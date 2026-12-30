@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Azure Service | Cloud Federations</title><meta name="description" content="Cloud Federations helps organizations migrate, modernize and operate workloads on Microsoft Azure — from IaaS and PaaS migration to Azure App Service, Azure…"><meta name="robots" content="noindex"><link rel="canonical" href="https://w3.cloudfeds.com/cloud-services/azure-service/"><meta property="og:type" content="website"><meta property="og:site_name" content="Cloud Federations"><meta property="og:title" content="Azure Service | Cloud Federations"><meta property="og:description" content="Cloud Federations helps organizations migrate, modernize and operate workloads on Microsoft Azure — from IaaS and PaaS migration to Azure App Service, Azure…"><meta property="og:url" content="https://w3.cloudfeds.com/cloud-services/azure-service/"><meta property="og:image" content="https://w3.cloudfeds.com/assets/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#7600b6"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="preload" href="/assets/jost.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/site.css?v=1.0.0"><script src="/assets/config.js?v=1.0.0" defer></script><script src="/assets/site.js?v=1.0.0" defer></script></head>
+<body class="p-cloud-services-azure-service"><a class="skip" href="#main">Skip to content</a><header class="top"><div class="hb"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><nav class="nav" aria-label="Main"><ul><li class="has"><a href="/" class="t">Home</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Home menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/home/infrastructure-transformation/"><b>Infrastructure Transformation</b><span>Landing zones, automation and platform engineering</span></a></li><li><a href="/home/application-modernization/"><b>Application Modernization</b><span>Assess, refactor and re-architect applications</span></a></li><li><a href="/home/customers/"><b>Customers</b><span>Who we work with, and how an engagement runs</span></a></li></ul></div></li><li class="has"><a href="/cloud-services/" class="t cur">Cloud Services</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Cloud Services menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop wide"><ul><li><a href="/cloud-services/aws-service/"><b>AWS Service</b><span>Serverless, containers and managed data</span></a></li><li><a href="/cloud-services/azure-service/" aria-current="page"><b>Azure Service</b><span>Migration, modernization and resilience</span></a></li><li><a href="/cloud-services/hybrid-cloud/"><b>Hybrid Cloud</b><span>The right environment for each workload</span></a></li><li><a href="/cloud-services/microservices/"><b>Microservices</b><span>Smaller, independent, resilient services</span></a></li><li><a href="/cloud-services/devsecops-pipeline/"><b>DevSecOps Pipeline</b><span>Security inside every release</span></a></li><li><a href="/cloud-services/machine-learning/"><b>Machine Learning</b><span>Models for prediction and optimization</span></a></li><li><a href="/cloud-services/infrastructure-automation/"><b>Infrastructure Automation</b><span>Terraform, CloudFormation and Ansible</span></a></li></ul></div></li><li class="has"><a href="/products/" class="t">Products</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Products menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/products/cloudfedsai/"><b>cloudfedsAI</b><span>Data engineering, governance and AI orchestration</span></a></li><li><a href="/products/x2cloud/"><b>x2Cloud</b><span>Multi-cloud cost visibility and optimization</span></a></li><li><a href="/products/vschool/"><b>vSchool</b><span>The hybrid classroom, powered by LLMs</span></a></li><li><a href="/products/resilientlifeline/"><b>resilientLifeline</b><span>Predictive resilience for critical infrastructure</span></a></li></ul></div></li><li class="has"><a href="/case-studies/" class="t">Case Studies</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Case Studies menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/case-studies/bcbs/"><b>BCBS</b><span>Healthcare claims processing on AWS</span></a></li><li><a href="/case-studies/liberty-mutual/"><b>Liberty Mutual</b><span>Serverless application delivery</span></a></li><li><a href="/case-studies/nielsen/"><b>Nielsen</b><span>Big data with AWS Lambda</span></a></li><li><a href="/case-studies/investment-firm/"><b>Investment Firm</b><span>Secure, automated AWS platform</span></a></li><li><a href="/case-studies/coca-cola/"><b>Coca-Cola Andina</b><span>Data lake, analytics and machine learning</span></a></li></ul></div></li><li><a href="/mines/" class="t">Mineral Sources</a></li><li class="has"><a href="/white-papers/" class="t">White Papers</a><button type="button" class="tg" aria-expanded="false" aria-label="Show White Papers menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/white-papers/"><b>White Papers</b><span>Guides and technical papers</span></a></li><li><a href="/white-papers/blogs/"><b>Blogs</b><span>Short reads from our engineers</span></a></li></ul></div></li><li><a href="/jobs/" class="t">Jobs</a></li><li><a href="/connect-with-us/" class="b">Connect with us</a></li></ul></nav><button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><i></i><i></i></button></div>
+<nav class="drawer" id="drawer" aria-label="Mobile" hidden><details><summary>Home</summary><ul><li><a href="/">Home page</a></li><li><a href="/home/infrastructure-transformation/">Infrastructure Transformation</a></li><li><a href="/home/application-modernization/">Application Modernization</a></li><li><a href="/home/customers/">Customers</a></li></ul></details><details open><summary>Cloud Services</summary><ul><li><a href="/cloud-services/">Overview</a></li><li><a href="/cloud-services/aws-service/">AWS Service</a></li><li><a href="/cloud-services/azure-service/" aria-current="page">Azure Service</a></li><li><a href="/cloud-services/hybrid-cloud/">Hybrid Cloud</a></li><li><a href="/cloud-services/microservices/">Microservices</a></li><li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li><li><a href="/cloud-services/machine-learning/">Machine Learning</a></li><li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li></ul></details><details><summary>Products</summary><ul><li><a href="/products/">Overview</a></li><li><a href="/products/cloudfedsai/">cloudfedsAI</a></li><li><a href="/products/x2cloud/">x2Cloud</a></li><li><a href="/products/vschool/">vSchool</a></li><li><a href="/products/resilientlifeline/">resilientLifeline</a></li></ul></details><details><summary>Case Studies</summary><ul><li><a href="/case-studies/">Overview</a></li><li><a href="/case-studies/bcbs/">BCBS</a></li><li><a href="/case-studies/liberty-mutual/">Liberty Mutual</a></li><li><a href="/case-studies/nielsen/">Nielsen</a></li><li><a href="/case-studies/investment-firm/">Investment Firm</a></li><li><a href="/case-studies/coca-cola/">Coca-Cola Andina</a></li></ul></details><a href="/mines/" class="solo">Mineral Sources</a><details><summary>White Papers</summary><ul><li><a href="/white-papers/">White Papers</a></li><li><a href="/white-papers/blogs/">Blogs</a></li></ul></details><a href="/jobs/" class="solo">Jobs</a><a href="/connect-with-us/" class="b">Connect with us</a></nav></header>
+<main id="main"><div class="hero f-service"><div class="w hg"><div class="hc"><nav class="crumb" aria-label="Breadcrumb"><a href="/cloud-services/">Cloud Services</a><span aria-hidden="true">/</span><span>Azure Service</span></nav><h1>Modernize on Azure. Build for <em>enterprise scale</em>.</h1><p class="lead">Cloud Federations helps organizations migrate, modernize and operate workloads on Microsoft Azure — from <strong>IaaS and PaaS migration</strong> to <strong>Azure App Service, Azure Functions, storage modernization, disaster recovery and cloud operations</strong>.</p><p class="btns"><a class="b" href="#azure-assessment">Run an Azure Assessment</a><a class="b ln" href="/connect-with-us/">Request a demo</a></p></div><div class="orbs" aria-hidden="true"><div class="o big pic"><svg viewBox="0 0 200 200"><path d="M100 22l66 38v76l-66 38-66-38V60z"/><path d="M34 60l66 38 66-38M100 98v76"/><circle cx="100" cy="22" r="13" fill="#ff00cf" stroke="none"/><circle cx="166" cy="136" r="13" fill="#56e245" stroke="none"/><circle cx="34" cy="136" r="13" fill="#a4d9ff" stroke="none"/></svg></div><i class="o a"></i><i class="o c"></i><i class="o d"></i></div></div></div><div class="w"><ol class="flow n4"><li><b>Assess</b><span>Infrastructure, applications, storage and migration dependencies</span></li><li><b>Architect</b><span>IaaS, PaaS, App Service, Functions and recovery patterns</span></li><li><b>Migrate</b><span>Workloads, applications, files and services with controlled risk</span></li><li><b>Operate</b><span>Manage, troubleshoot, optimize and improve continuously</span></li></ol></div><div class="w"><ul class="tags" aria-label="Technologies"><li>Azure Virtual Machines</li><li>Azure App Service</li><li>Azure Functions</li><li>Azure Storage</li><li>Azure Site Recovery</li><li>IaaS</li><li>PaaS</li><li>Application Refactoring</li><li>Cloud Migration</li><li>Azure Operations</li></ul></div>
+<section class="s"><div class="w">
+<div class="sh"><h2>Modernize Azure around the application and operating model</h2><p>Cloud Federations combines migration, platform engineering and application modernization so customers can move beyond simple infrastructure relocation.</p></div>
+<div class="cards n3"><article><p class="lab">Enterprise Migration</p><h3>Move complex estates with structure</h3><p>Plan and execute large-scale migrations from on-premises infrastructure into Azure with clear dependency, sequencing and validation patterns.</p><ul><li>Migration assessment</li><li>Wave planning</li><li>Dependency analysis</li><li>IaaS migration</li><li>Validation and cutover</li></ul></article><article><p class="lab">Application Modernization</p><h3>Move beyond traditional monoliths</h3><p>Refactor legacy web applications into Azure-managed application platforms where modernization can improve agility and operations.</p><ul><li>Azure App Service</li><li>Application refactoring</li><li>PaaS modernization</li><li>Web application migration</li><li>Managed runtime patterns</li></ul></article><article><p class="lab">Serverless</p><h3>Modernize APIs and services</h3><p>Move suitable web services and APIs into Azure Functions to reduce infrastructure management and support event-driven application patterns.</p><ul><li>Azure Functions</li><li>API modernization</li><li>Event-driven workloads</li><li>Serverless migration</li><li>Operational simplification</li></ul></article></div>
+</div></section>
+<section class="s deep"><div class="w">
+<div class="sh"><h2>Azure capabilities engineered as one transformation program</h2><p>Bring migration, application modernization, storage, disaster recovery and cloud operations together instead of treating them as isolated services.</p></div>
+<div class="cols n3"><article><p class="lab">Compute & Platform</p><h3>IaaS + PaaS</h3><p>Use Azure infrastructure and managed application platforms based on workload requirements.</p><ul><li>Azure Virtual Machines</li><li>Azure App Service</li><li>Azure Functions</li><li>Enterprise-scale deployments</li><li>Application refactoring</li></ul></article><article><p class="lab">Storage & Data Movement</p><h3>Modernize file and object storage</h3><p>Move static files, SMB workloads and cloud storage into Azure storage patterns.</p><ul><li>Azure Storage</li><li>Static file migration</li><li>SMB storage migration</li><li>Cross-cloud data movement</li><li>Migration validation</li></ul></article><article><p class="lab">Resilience & Operations</p><h3>Operate for continuity</h3><p>Build recovery and operational processes around Azure environments and tenants.</p><ul><li>Azure Site Recovery</li><li>Business continuity</li><li>Data protection</li><li>Deployment management</li><li>Troubleshooting and operations</li></ul></article></div>
+</div></section>
+<section class="s tint"><div class="w">
+<div class="sh"><h2>From monolith to managed Azure platform</h2><p>Modernization can reduce the amount of infrastructure an application team must manage while improving deployment speed, scalability and operational consistency.</p></div>
+<div class="panels"><article><h3>Azure App Service modernization</h3><p>Re-architect traditional web applications into managed application-service patterns where they can benefit from a more standardized runtime and operating model.</p><dl><div><dt>Assess</dt><dd>Application architecture</dd></div><div><dt>Refactor</dt><dd>Reduce monolithic coupling</dd></div><div><dt>Deploy</dt><dd>Managed application platform</dd></div><div><dt>Improve</dt><dd>Agility and operations</dd></div></dl></article><article><h3>Azure Functions serverless migration</h3><p>Move suitable APIs and services into serverless execution models to simplify infrastructure management and align runtime resources more closely with demand.</p><dl><div><dt>APIs</dt><dd>Service modernization</dd></div><div><dt>Events</dt><dd>Serverless workflows</dd></div><div><dt>Scale</dt><dd>Elastic execution</dd></div><div><dt>Ops</dt><dd>Less server management</dd></div></dl></article></div>
+</div></section>
+<section class="s"><div class="w">
+<div class="sh"><h2>Design Azure resilience before disruption</h2><p>Use Azure Site Recovery and structured recovery planning to support business continuity and data protection for critical workloads.</p></div>
+<div class="cards n3"><article><p class="lab">Recovery Architecture</p><h3>Plan for failure</h3><p>Define recovery scope, dependencies, priorities and failover requirements.</p><ul><li>Workload criticality</li><li>Recovery sequencing</li><li>Dependency mapping</li><li>Continuity requirements</li></ul></article><article><p class="lab">Azure Site Recovery</p><h3>Implement recovery patterns</h3><p>Use Azure Site Recovery to support protected workload recovery and continuity.</p><ul><li>Replication planning</li><li>Recovery configuration</li><li>Failover workflows</li><li>Recovery validation</li></ul></article><article><p class="lab">Operational Readiness</p><h3>Test before it matters</h3><p>Build repeatable operational procedures around recovery and restoration.</p><ul><li>Recovery testing</li><li>Runbooks</li><li>Operational ownership</li><li>Continuous improvement</li></ul></article></div>
+</div></section>
+<section class="s"><div class="w">
+<div class="sh"><h2>From Azure assessment to continuous operations</h2><p>Use a structured lifecycle to move workloads, modernize applications and establish Azure operations without treating migration as the end state.</p></div>
+<ol class="path n7"><li><h3>Discover</h3><p>Inventory applications, infrastructure and storage.</p></li><li><h3>Assess</h3><p>Evaluate Azure readiness and modernization paths.</p></li><li><h3>Architect</h3><p>Design IaaS, PaaS, serverless and recovery patterns.</p></li><li><h3>Migrate</h3><p>Move workloads, files and services through controlled waves.</p></li><li><h3>Modernize</h3><p>Refactor applications into managed Azure services.</p></li><li><h3>Protect</h3><p>Implement resilience and disaster recovery.</p></li><li><h3>Operate</h3><p>Manage, troubleshoot and optimize continuously.</p></li></ol>
+</div></section>
+<section class="s tint" id="azure-assessment"><div class="w">
+<div class="sh"><h2>Run an Azure Modernization Assessment</h2><p>Choose a workload profile and run a simulated Azure assessment through discovery, readiness, service mapping, migration, modernization and validation.</p></div>
+<div class="demo">
+<div class="demo-h">
+<div>
+<div class="demo-t"> Cloud Federations <span>Azure</span> Assessment Console </div>
+<div class="demo-s"> Migration · App Service · Functions · Storage · Site Recovery </div>
+</div>
+<div class="demo-st" id="pocStatus"> READY </div>
+</div>
+<div class="cfg">
+<div>
+<p class="l">Workload profile</p>
+<div class="modes">
+<button class="mode active" id="modeMigration" onclick="selectScenario('Enterprise Migration')" type="button"> Enterprise Migration </button>
+<button class="mode" id="modeApp" onclick="selectScenario('App Modernization')" type="button"> App Modernization </button>
+<button class="mode" id="modeDR" onclick="selectScenario('Disaster Recovery')" type="button"> Disaster Recovery </button>
+</div>
+</div>
+<div>
+<p class="l">Cloud Platform</p>
+<div class="cfgv"> Microsoft Azure </div>
+</div>
+<div>
+<p class="l">Assessment Mode</p>
+<div class="cfgv"> Migration + Modernization + Resilience </div>
+</div>
+</div><div class="acts">
+<button class="b run" id="runPocButton" onclick="runPOC()" type="button"> Run Assessment </button>
+<button class="b ln rst" onclick="resetPOC()" type="button"> Reset </button>
+<a class="b ln" href="/connect-with-us/"> Start a Real Azure Assessment </a>
+</div>
+<div class="stages">
+<div class="stage" id="stage1">
+<div class="stage-h">
+<span class="n">01</span>
+<span class="sv" id="stage1Status">Waiting</span>
+</div>
+<h3>Discover</h3>
+<p>Inventory workloads, applications, storage and dependencies.</p>
+<div aria-hidden="true" class="track"><div class="bar" id="progress1"></div></div>
+</div>
+<div class="stage" id="stage2">
+<div class="stage-h">
+<span class="n">02</span>
+<span class="sv" id="stage2Status">Waiting</span>
+</div>
+<h3>Assess</h3>
+<p>Evaluate Azure readiness, modernization fit and migration risk.</p>
+<div aria-hidden="true" class="track"><div class="bar" id="progress2"></div></div>
+</div>
+<div class="stage" id="stage3">
+<div class="stage-h">
+<span class="n">03</span>
+<span class="sv" id="stage3Status">Waiting</span>
+</div>
+<h3>Map Services</h3>
+<p>Map workload needs to Azure IaaS, PaaS, Functions, Storage and recovery.</p>
+<div aria-hidden="true" class="track"><div class="bar" id="progress3"></div></div>
+</div>
+<div class="stage" id="stage4">
+<div class="stage-h">
+<span class="n">04</span>
+<span class="sv" id="stage4Status">Waiting</span>
+</div>
+<h3>Migrate</h3>
+<p>Simulate controlled workload, application and storage migration.</p>
+<div aria-hidden="true" class="track"><div class="bar" id="progress4"></div></div>
+</div>
+<div class="stage" id="stage5">
+<div class="stage-h">
+<span class="n">05</span>
+<span class="sv" id="stage5Status">Waiting</span>
+</div>
+<h3>Modernize</h3>
+<p>Apply App Service, Functions and managed Azure patterns where appropriate.</p>
+<div aria-hidden="true" class="track"><div class="bar" id="progress5"></div></div>
+</div>
+<div class="stage" id="stage6">
+<div class="stage-h">
+<span class="n">06</span>
+<span class="sv" id="stage6Status">Waiting</span>
+</div>
+<h3>Validate</h3>
+<p>Validate operations, continuity, performance and migration outcomes.</p>
+<div aria-hidden="true" class="track"><div class="bar" id="progress6"></div></div>
+</div>
+</div>
+<div class="nums">
+<div>
+<div class="v" id="metricWorkloads">—</div>
+<div class="l">Workloads Reviewed</div>
+</div>
+<div>
+<div class="v" id="metricPatterns">—</div>
+<div class="l">Azure Patterns Identified</div>
+</div>
+<div>
+<div class="v" id="metricChecks">—</div>
+<div class="l">Validation Checks</div>
+</div>
+<div>
+<div class="v" id="metricActions">—</div>
+<div class="l">Priority Actions</div>
+</div>
+</div>
+<div class="finds">
+<h4 class="sub-t"> Azure Assessment Findings </h4>
+<div class="finds-g">
+<div class="find">
+<div class="l">IaaS migration candidates</div>
+<strong id="findingIaaS">—</strong>
+<span id="findingIaaSDetail">Awaiting workload assessment</span>
+</div>
+<div class="find">
+<div class="l">App Service candidates</div>
+<strong id="findingApp">—</strong>
+<span id="findingAppDetail">Awaiting modernization analysis</span>
+</div>
+<div class="find">
+<div class="l">Serverless candidates</div>
+<strong id="findingFunctions">—</strong>
+<span id="findingFunctionsDetail">Awaiting service mapping</span>
+</div>
+<div class="find">
+<div class="l">Recovery gaps</div>
+<strong id="findingDR">—</strong>
+<span id="findingDRDetail">Awaiting resilience validation</span>
+</div>
+</div>
+</div>
+<div class="rds">
+<h4 class="sub-t"> Azure Readiness </h4>
+<div class="rd">
+<div class="rl">Migration readiness</div>
+<div aria-hidden="true" class="track"><div class="bar" id="migrationBar"></div></div>
+<div class="rv" id="migrationValue">—</div>
+</div>
+<div class="rd">
+<div class="rl">Modernization readiness</div>
+<div aria-hidden="true" class="track"><div class="bar" id="modernizationBar"></div></div>
+<div class="rv" id="modernizationValue">—</div>
+</div>
+<div class="rd">
+<div class="rl">Operational readiness</div>
+<div aria-hidden="true" class="track"><div class="bar" id="operationsBar"></div></div>
+<div class="rv" id="operationsValue">—</div>
+</div>
+<div class="rd">
+<div class="rl">Recovery readiness</div>
+<div aria-hidden="true" class="track"><div class="bar" id="recoveryBar"></div></div>
+<div class="rv" id="recoveryValue">—</div>
+</div>
+</div>
+<div class="summ">
+<h4 class="sub-t"> Azure Modernization Summary </h4>
+<div class="pending" id="pocSummary"> Run the assessment to compile an Azure modernization summary. </div>
+</div>
+<div class="log">
+<h4 class="sub-t"> Azure Assessment Activity </h4>
+<div aria-label="Activity" aria-live="polite" class="logbox" id="pocLog" role="log" tabindex="0">
+<div class="log-line">Azure modernization assessment ready.</div>
+<div class="log-line muted">Choose a workload profile and run the simulation.</div>
+</div>
+</div>
+<div class="note">This demo runs on simulated data in your browser.</div>
+</div>
+<div class="next"><div><h3>Validate the Azure pattern with a real workload</h3><p>Move from the interactive demonstration to a focused engagement using your applications, infrastructure, storage, availability and business-continuity requirements.</p><a class="b" href="/connect-with-us/">Talk to our team</a></div><ul><li>Assess representative Azure migration candidates</li><li>Identify IaaS and PaaS modernization paths</li><li>Evaluate App Service opportunities</li><li>Identify Azure Functions candidates</li><li>Plan storage and file migration</li><li>Design Site Recovery workflows</li><li>Validate deployment and operational processes</li><li>Produce an Azure modernization roadmap</li></ul></div>
+</div></section>
+<section class="cta"><div class="w"><h2>Modernize Azure with a practical path from migration to operations</h2><p>Bring enterprise migration, App Service, Azure Functions, storage, disaster recovery and cloud operations together into one transformation approach.</p><p class="btns"><a class="b" href="/connect-with-us/">Start an Azure Assessment</a></p></div></section>
+</main>
+<footer class="foot"><div class="w fg"><div class="fa"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><address>3615 Chain Bridge Road<br>Fairfax, VA 22030</address><p><a href="tel:+17035926493">+1 (703) 592-6493</a><br><a href="tel:+18884877801">+1 (888) 487-7801</a></p><ul class="certs"><li><img src="/assets/img/badge-cmmc.webp" width="72" height="72" alt="CMMC Level 2" loading="lazy"></li><li><img src="/assets/img/badge-cmmi.webp" width="72" height="72" alt="CMMI Level 2" loading="lazy"></li><li><img src="/assets/img/badge-iso.webp" width="72" height="72" alt="ISO 27001" loading="lazy"></li></ul></div>
+<div><h2>Cloud Services</h2><ul><li><a href="/cloud-services/aws-service/">AWS Service</a></li><li><a href="/cloud-services/azure-service/">Azure Service</a></li><li><a href="/cloud-services/hybrid-cloud/">Hybrid Cloud</a></li><li><a href="/cloud-services/microservices/">Microservices</a></li><li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li><li><a href="/cloud-services/machine-learning/">Machine Learning</a></li><li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li></ul></div>
+<div><h2>Products</h2><ul><li><a href="/products/cloudfedsai/">cloudfedsAI</a></li><li><a href="/products/x2cloud/">x2Cloud</a></li><li><a href="/products/vschool/">vSchool</a></li><li><a href="/products/resilientlifeline/">resilientLifeline</a></li></ul><h2>Minerals</h2><ul><li><a href="/mines/">Mineral Sources</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="/case-studies/">Case Studies</a></li><li><a href="/home/customers/">Customers</a></li><li><a href="/white-papers/">White Papers</a></li><li><a href="/white-papers/blogs/">Blogs</a></li><li><a href="/jobs/">Jobs</a></li><li><a href="/connect-with-us/">Connect with us</a></li></ul></div>
+<div><h2>Email</h2><ul><li><a href="mailto:sales@cloudfeds.com">sales@cloudfeds.com</a></li><li><a href="mailto:info@cloudfeds.com">info@cloudfeds.com</a></li><li><a href="mailto:jobs@cloudfeds.com">jobs@cloudfeds.com</a></li><li><a href="mailto:mines@cloudfeds.com">mines@cloudfeds.com</a></li></ul><h2>Follow</h2><ul><li><a href="https://www.linkedin.com/company/cloud-federations/" rel="noopener">LinkedIn</a></li><li><a href="https://www.facebook.com/profile.php?id=61558166520279" rel="noopener">Facebook</a></li></ul></div></div>
+<div class="w base"><span>© 2026 Cloud Federations, Inc. · Version 1.0.0</span><span><a href="/privacy/">Privacy</a></span></div></footer>
+<script>
+let pocScenario = "Enterprise Migration";
+let pocRunning = false;
+
+function selectScenario(scenario){
+  if(pocRunning) return;
+
+  pocScenario = scenario;
+
+  document.getElementById("modeMigration").classList.toggle("active", scenario === "Enterprise Migration");
+  document.getElementById("modeApp").classList.toggle("active", scenario === "App Modernization");
+  document.getElementById("modeDR").classList.toggle("active", scenario === "Disaster Recovery");
+
+  addLog("Workload profile selected: " + scenario + ".");
+}
+
+function addLog(message,type=""){
+  const log = document.getElementById("pocLog");
+  const line = document.createElement("div");
+
+  line.className = "log-line " + type;
+  line.textContent = message;
+
+  log.appendChild(line);
+  log.scrollTop = log.scrollHeight;
+}
+
+function delay(ms){
+  return new Promise(resolve => setTimeout(resolve,ms));
+}
+
+async function runStage(number,messages){
+  const stage = document.getElementById("stage" + number);
+  const status = document.getElementById("stage" + number + "Status");
+  const progress = document.getElementById("progress" + number);
+
+  stage.classList.add("running");
+  status.textContent = "Running";
+  progress.style.width = "10%";
+
+  for(let i=0;i<messages.length;i++){
+    await delay(460);
+    addLog(messages[i]);
+    progress.style.width = (((i+1)/messages.length)*100) + "%";
+  }
+
+  await delay(220);
+
+  stage.classList.remove("running");
+  stage.classList.add("complete");
+  status.textContent = "Complete";
+}
+
+async function runPOC(){
+  if(pocRunning) return;
+
+  resetPOC(false);
+  pocRunning = true;
+
+  const button = document.getElementById("runPocButton");
+  const overall = document.getElementById("pocStatus");
+
+  button.textContent = "Running...";
+  overall.textContent = "RUNNING";
+
+  addLog("Starting Azure modernization assessment: " + pocScenario + ".");
+
+  /* DISCOVER */
+  await runStage(1,[
+    "Discovering simulated infrastructure and application workloads...",
+    "Mapping storage and service dependencies...",
+    "Reviewing migration and recovery requirements...",
+    "Azure discovery baseline complete."
+  ]);
+
+  document.getElementById("metricWorkloads").textContent = "118";
+
+  /* ASSESS */
+  await runStage(2,[
+    "Evaluating Azure migration readiness...",
+    "Assessing IaaS and PaaS modernization options...",
+    "Reviewing application and storage complexity...",
+    "Azure readiness assessment complete."
+  ]);
+
+  document.getElementById("findingIaaS").textContent = "46";
+  document.getElementById("findingIaaSDetail").textContent =
+    "Workloads suited for Azure infrastructure migration";
+
+  document.getElementById("migrationBar").style.width = "76%";
+  document.getElementById("migrationValue").textContent = "76%";
+
+  /* MAP SERVICES */
+  await runStage(3,[
+    "Mapping workloads to Azure platform patterns...",
+    "Evaluating Azure App Service candidates...",
+    "Identifying Azure Functions opportunities...",
+    "Reviewing storage and Site Recovery requirements..."
+  ]);
+
+  document.getElementById("metricPatterns").textContent = "10";
+
+  document.getElementById("findingApp").textContent = "17";
+  document.getElementById("findingAppDetail").textContent =
+    "Applications suited for Azure App Service modernization";
+
+  document.getElementById("findingFunctions").textContent = "12";
+  document.getElementById("findingFunctionsDetail").textContent =
+    "APIs and services suited for Azure Functions serverless patterns";
+
+  document.getElementById("modernizationBar").style.width = "72%";
+  document.getElementById("modernizationValue").textContent = "72%";
+
+  /* MIGRATE */
+  await runStage(4,[
+    "Executing simulated migration wave...",
+    "Migrating representative storage and workload data...",
+    "Validating application connectivity...",
+    "Migration simulation complete."
+  ]);
+
+  /* MODERNIZE */
+  await runStage(5,[
+    "Applying App Service modernization patterns...",
+    "Converting selected API workloads to Azure Functions...",
+    "Preparing operational deployment model...",
+    "Modernization target state prepared."
+  ]);
+
+  document.getElementById("operationsBar").style.width = "84%";
+  document.getElementById("operationsValue").textContent = "84%";
+
+  /* VALIDATE */
+  await runStage(6,[
+    "Running functional and deployment checks...",
+    "Validating simulated Site Recovery readiness...",
+    "Reviewing continuity and operational controls...",
+    "Azure validation complete."
+  ]);
+
+  document.getElementById("metricChecks").textContent = "40/40";
+  document.getElementById("metricActions").textContent = "13";
+
+  document.getElementById("findingDR").textContent = "5";
+  document.getElementById("findingDRDetail").textContent =
+    "Simulated recovery, continuity and operational gaps";
+
+  document.getElementById("recoveryBar").style.width = "82%";
+  document.getElementById("recoveryValue").textContent = "82%";
+
+  const summary = document.getElementById("pocSummary");
+  summary.classList.remove("pending");
+  summary.textContent =
+    "Azure modernization summary: 118 simulated workloads were reviewed and 10 Azure target patterns were identified. " +
+    "The assessment surfaced 46 IaaS migration candidates, 17 Azure App Service candidates and 12 Azure Functions opportunities. " +
+    "All 40 simulated validation checks completed successfully, with five recovery or operational gaps identified. " +
+    "Next actions: prioritize the 13 highest-value migration and modernization actions, close the recovery gaps and validate App Service, Functions, Storage and Site Recovery patterns with a representative production workload.";
+
+  addLog("Azure modernization summary compiled.","success");
+  addLog("Azure assessment simulation completed successfully.","success");
+
+  overall.textContent = "COMPLETE";
+  button.textContent = "Assessment Complete";
+  pocRunning = false;
+}
+
+function resetPOC(writeLog=true){
+  pocRunning = false;
+
+  for(let i=1;i<=6;i++){
+    const stage = document.getElementById("stage" + i);
+
+    stage.classList.remove("running","complete");
+
+    document.getElementById("stage" + i + "Status").textContent = "Waiting";
+    document.getElementById("progress" + i).style.width = "0%";
+  }
+
+  [
+    "metricWorkloads",
+    "metricPatterns",
+    "metricChecks",
+    "metricActions",
+    "findingIaaS",
+    "findingApp",
+    "findingFunctions",
+    "findingDR"
+  ].forEach(id=>{
+    document.getElementById(id).textContent = "—";
+  });
+
+  document.getElementById("findingIaaSDetail").textContent = "Awaiting workload assessment";
+  document.getElementById("findingAppDetail").textContent = "Awaiting modernization analysis";
+  document.getElementById("findingFunctionsDetail").textContent = "Awaiting service mapping";
+  document.getElementById("findingDRDetail").textContent = "Awaiting resilience validation";
+
+  [
+    "migrationBar",
+    "modernizationBar",
+    "operationsBar",
+    "recoveryBar"
+  ].forEach(id=>{
+    document.getElementById(id).style.width = "0%";
+  });
+
+  [
+    "migrationValue",
+    "modernizationValue",
+    "operationsValue",
+    "recoveryValue"
+  ].forEach(id=>{
+    document.getElementById(id).textContent = "—";
+  });
+
+  const summary = document.getElementById("pocSummary");
+  summary.classList.add("pending");
+  summary.textContent = "Run the assessment to compile an Azure modernization summary.";
+
+  document.getElementById("pocStatus").textContent = "READY";
+  document.getElementById("runPocButton").textContent = "Run Assessment";
+
+  if(writeLog){
+    document.getElementById("pocLog").innerHTML = "";
+
+    addLog("Azure modernization assessment reset.");
+    addLog("Choose a workload profile and run the simulation.","muted");
+  }
+}
+</script></body></html>
