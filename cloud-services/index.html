@@ -1,60 +1,791 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cloud Services | Cloud Federations</title><meta name="description" content="Cloud Federations provides a comprehensive cloud-services approach for transitioning on-premises infrastructure and applications to cloud environments. Plan…"><link rel="canonical" href="https://www.cloudfeds.com/cloud-services/"><meta property="og:type" content="website"><meta property="og:site_name" content="Cloud Federations"><meta property="og:title" content="Cloud Services | Cloud Federations"><meta property="og:description" content="Cloud Federations provides a comprehensive cloud-services approach for transitioning on-premises infrastructure and applications to cloud environments. Plan…"><meta property="og:url" content="https://www.cloudfeds.com/cloud-services/"><meta property="og:image" content="https://www.cloudfeds.com/assets/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#7600b6"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="preload" href="/assets/jost.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/site.css?v=1.5.3"><script src="/assets/config.js?v=1.5.3" defer></script><script src="/assets/site.js?v=1.5.3" defer></script></head>
-<body class="p-cloud-services"><a class="skip" href="#main">Skip to content</a><header class="top"><div class="hb"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><nav class="nav" aria-label="Main"><ul><li class="has"><a href="/" class="t">Home</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Home menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/home/infrastructure-transformation/"><b>Infrastructure Transformation</b><span>Landing zones, automation and platform engineering</span></a></li><li><a href="/home/application-modernization/"><b>Application Modernization</b><span>Assess, refactor and re-architect applications</span></a></li><li><a href="/home/customers/"><b>Customers</b><span>Who we work with, and how an engagement runs</span></a></li></ul></div></li><li class="has"><a href="/cloud-services/" class="t cur" aria-current="page">Cloud Services</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Cloud Services menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop wide"><ul><li><a href="/cloud-services/aws-service/"><b>AWS Service</b><span>Serverless, containers and managed data</span></a></li><li><a href="/cloud-services/azure-service/"><b>Azure Service</b><span>Migration, modernization and resilience</span></a></li><li><a href="/cloud-services/hybrid-cloud/"><b>Hybrid Cloud</b><span>The right environment for each workload</span></a></li><li><a href="/cloud-services/microservices/"><b>Microservices</b><span>Smaller, independent, resilient services</span></a></li><li><a href="/cloud-services/devsecops-pipeline/"><b>DevSecOps Pipeline</b><span>Security inside every release</span></a></li><li><a href="/cloud-services/machine-learning/"><b>Machine Learning</b><span>Models for prediction and optimization</span></a></li><li><a href="/cloud-services/infrastructure-automation/"><b>Infrastructure Automation</b><span>Terraform, CloudFormation and Ansible</span></a></li></ul></div></li><li class="has"><a href="/products/" class="t">Products</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Products menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/products/cloudfedsai/"><b>cloudfedsAI</b><span>Data engineering, governance and AI orchestration</span></a></li><li><a href="/products/x2cloud/"><b>x2Cloud</b><span>Multi-cloud cost visibility and optimization</span></a></li><li><a href="/products/vschool/"><b>vSchool</b><span>The hybrid classroom, powered by LLMs</span></a></li><li><a href="/products/resilientlifeline/"><b>resilientLifeline</b><span>Predictive resilience for critical infrastructure</span></a></li></ul></div></li><li class="has"><a href="/case-studies/" class="t">Case Studies</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Case Studies menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/case-studies/bcbs/"><b>BCBS</b><span>Healthcare claims processing on AWS</span></a></li><li><a href="/case-studies/liberty-mutual/"><b>Liberty Mutual</b><span>Serverless application delivery</span></a></li><li><a href="/case-studies/nielsen/"><b>Nielsen</b><span>Big data with AWS Lambda</span></a></li><li><a href="/case-studies/investment-firm/"><b>Investment Firm</b><span>Secure, automated AWS platform</span></a></li><li><a href="/case-studies/coca-cola/"><b>Coca-Cola Andina</b><span>Data lake, analytics and machine learning</span></a></li></ul></div></li><li><a href="/mines/" class="t">Mineral Sources</a></li><li class="has"><a href="/white-papers/" class="t">White Papers</a><button type="button" class="tg" aria-expanded="false" aria-label="Show White Papers menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/white-papers/"><b>White Papers</b><span>Guides and technical papers</span></a></li><li><a href="/white-papers/blogs/"><b>Blogs</b><span>Short reads from our engineers</span></a></li></ul></div></li><li><a href="/jobs/" class="t">Jobs</a></li><li><a href="/connect-with-us/" class="b">Connect with us</a></li></ul></nav><button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><i></i><i></i></button></div>
-<nav class="drawer" id="drawer" aria-label="Mobile" hidden><details><summary>Home</summary><ul><li><a href="/">Home page</a></li><li><a href="/home/infrastructure-transformation/">Infrastructure Transformation</a></li><li><a href="/home/application-modernization/">Application Modernization</a></li><li><a href="/home/customers/">Customers</a></li></ul></details><details open><summary>Cloud Services</summary><ul><li><a href="/cloud-services/" aria-current="page">Overview</a></li><li><a href="/cloud-services/aws-service/">AWS Service</a></li><li><a href="/cloud-services/azure-service/">Azure Service</a></li><li><a href="/cloud-services/hybrid-cloud/">Hybrid Cloud</a></li><li><a href="/cloud-services/microservices/">Microservices</a></li><li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li><li><a href="/cloud-services/machine-learning/">Machine Learning</a></li><li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li></ul></details><details><summary>Products</summary><ul><li><a href="/products/">Overview</a></li><li><a href="/products/cloudfedsai/">cloudfedsAI</a></li><li><a href="/products/x2cloud/">x2Cloud</a></li><li><a href="/products/vschool/">vSchool</a></li><li><a href="/products/resilientlifeline/">resilientLifeline</a></li></ul></details><details><summary>Case Studies</summary><ul><li><a href="/case-studies/">Overview</a></li><li><a href="/case-studies/bcbs/">BCBS</a></li><li><a href="/case-studies/liberty-mutual/">Liberty Mutual</a></li><li><a href="/case-studies/nielsen/">Nielsen</a></li><li><a href="/case-studies/investment-firm/">Investment Firm</a></li><li><a href="/case-studies/coca-cola/">Coca-Cola Andina</a></li></ul></details><a href="/mines/" class="solo">Mineral Sources</a><details><summary>White Papers</summary><ul><li><a href="/white-papers/">White Papers</a></li><li><a href="/white-papers/blogs/">Blogs</a></li></ul></details><a href="/jobs/" class="solo">Jobs</a><a href="/connect-with-us/" class="b">Connect with us</a></nav></header>
-<main id="main"><div class="hero f-service"><div class="w hg"><div class="hc"><h1>Move to cloud with a <em>clear path from strategy to operations.</em></h1><p class="lead">Cloud Federations provides a comprehensive cloud-services approach for transitioning on-premises infrastructure and applications to cloud environments. <strong>Plan the migration, choose the right cloud, modernize where it creates value, protect workloads and continuously optimize the environment.</strong></p><p class="btns"><a class="b" href="#assessment">Run a Cloud Readiness Assessment</a><a class="b ln" href="/connect-with-us/">Request a demo</a></p></div><div class="orbs" aria-hidden="true"><div class="o big pic"><svg viewBox="0 0 200 200"><path d="M56 146h92a34 34 0 0 0 4-67.800A52 52 0 0 0 52 72a37 37 0 0 0 4 74z"/><path d="M100 128V92M84 106l16-16 16 16"/><circle cx="60" cy="170" r="11" fill="#ff00cf" stroke="none"/><circle cx="100" cy="176" r="11" fill="#56e245" stroke="none"/><circle cx="140" cy="170" r="11" fill="#a4d9ff" stroke="none"/></svg></div><i class="o a"></i><i class="o c"></i><i class="o d"></i></div></div></div><div class="w"><ol class="flow n4"><li><b>Assess &amp; Plan</b><span>Infrastructure, workloads, business priorities</span></li><li><b>Migrate</b><span>Applications, infrastructure and data</span></li><li><b>Modernize</b><span>Cloud-native architecture and delivery</span></li><li><b>Secure &amp; Optimize</b><span>Performance, cost, operations and improvement</span></li></ol></div><div class="w"><ul class="tags" aria-label="Technologies"><li>AWS</li><li>Azure</li><li>GCP</li><li>Hybrid Cloud</li><li>Microservices</li><li>DevSecOps</li><li>Machine Learning</li><li>Infrastructure Automation</li></ul></div>
-<section class="shotw"><div class="w"><figure class="shot"><div class="si"><img src="/assets/img/scene-network.webp" srcset="/assets/img/scene-network-s.webp 1000w, /assets/img/scene-network.webp 1600w" sizes="(max-width:1290px) 95vw, 1240px" width="1600" height="900" alt="A world map with glowing links between regions and panels for networking, security and monitoring" style="object-position:42%" loading="lazy"></div><figcaption>Regions, networks, security and monitoring, planned as one environment.</figcaption></figure></div></section>
-<section class="s"><div class="w">
-<div class="sh"><h2>Cloud services across the transformation lifecycle</h2><p>Bring provider expertise, modernization, automation, security and cloud operations together under one transformation approach.</p></div>
-<div class="tiles n9"><article><p class="lab">AWS</p><h3>AWS Services</h3><p>Plan, migrate, modernize and optimize workloads using AWS cloud capabilities.</p><a class="more" href="/cloud-services/aws-service/">Explore AWS Services</a></article><article><p class="lab">Azure</p><h3>Azure Services</h3><p>Build and transform cloud environments using Microsoft Azure services and operating patterns.</p><a class="more" href="/cloud-services/azure-service/">Explore Azure Services</a></article><article><p class="lab">Hybrid</p><h3>Hybrid Cloud</h3><p>Connect cloud and existing infrastructure to support flexible workload placement and operations.</p><a class="more" href="/cloud-services/hybrid-cloud/">Explore Hybrid Cloud</a></article><article><p class="lab">Architecture</p><h3>Microservices</h3><p>Modernize applications with cloud-native, service-oriented architecture and scalable delivery patterns.</p><a class="more" href="/cloud-services/microservices/">Explore Microservices</a></article><article><p class="lab">Delivery</p><h3>DevSecOps Pipeline</h3><p>Integrate automation and security throughout software delivery to improve speed and confidence.</p><a class="more" href="/cloud-services/devsecops-pipeline/">Explore DevSecOps</a></article><article><p class="lab">Intelligence</p><h3>Machine Learning</h3><p>Turn cloud-scale data into predictive models, optimization opportunities and actionable intelligence.</p><a class="more" href="/cloud-services/machine-learning/">Explore Machine Learning</a></article><article><p class="lab">Automation</p><h3>Infrastructure Automation</h3><p>Use Infrastructure as Code and automation to improve repeatability, scalability and operational efficiency.</p><a class="more" href="/cloud-services/infrastructure-automation/">Explore Infrastructure Automation</a></article><article><p class="lab">Migration</p><h3>Cloud Migration</h3><p>Choose rehosting, refactoring or rebuilding approaches based on workload needs and transformation goals.</p><a class="more" href="#assessment">Assess Migration Readiness</a></article><article><p class="lab">Operations</p><h3>Optimize &amp; Improve</h3><p>Continuously review cloud resources, performance, costs, architecture and operating practices.</p><a class="more" href="/connect-with-us/">Talk to Cloud Federations</a></article></div>
-</div></section>
-<section class="s deep"><div class="w">
-<div class="sh"><h2>A complete cloud migration and modernization approach</h2><p>Cloud transformation is more than moving workloads. Planning, provider selection, cloud-native design, secure data migration, application migration, testing, optimization, training and continuous improvement all contribute to sustainable outcomes.</p></div>
-<div class="rows n10"><article><h3>Expert Planning</h3><p>Assess current infrastructure, identify workloads and build a migration plan around business needs.</p></article><article><h3>Cloud Provider Choice</h3><p>Select AWS, Azure or GCP according to workload, integration and performance requirements.</p></article><article><h3>Cloud-Native Design</h3><p>Modernize with patterns such as microservices, serverless computing and containerization where appropriate.</p></article><article><h3>Secure Data Migration</h3><p>Develop a strategy for secure, efficient data transfer while minimizing disruption and downtime.</p></article><article><h3>Flexible Application Migration</h3><p>Apply rehosting, refactoring or rebuilding based on application needs and desired cloud benefits.</p></article><article><h3>Security-First Approach</h3><p>Integrate security practices and compliance measures into the cloud environment.</p></article><article><h3>Rigorous Testing</h3><p>Validate migrated workloads before go-live to confirm performance and expected behavior.</p></article><article><h3>Cost Optimization</h3><p>Monitor and optimize cloud resources to improve performance and reduce unnecessary cost.</p></article><article><h3>Training &amp; Support</h3><p>Prepare teams to manage, operate and troubleshoot the transformed cloud environment.</p></article><article><h3>Continuous Improvement</h3><p>Refine cloud architecture and processes as business needs and technology continue to evolve.</p></article></div>
-</div></section>
-<section class="s"><div class="w">
-<div class="sh"><h2>From discovery to continuous cloud improvement</h2><p>A structured journey reduces uncertainty and creates clear decision points throughout transformation.</p></div>
-<ol class="path n6"><li><h3>Discover</h3><p>Inventory infrastructure, applications, data and dependencies.</p></li><li><h3>Assess</h3><p>Evaluate readiness, risks, migration options and cloud fit.</p></li><li><h3>Plan</h3><p>Define target cloud, waves, architecture and controls.</p></li><li><h3>Migrate</h3><p>Move workloads and data using the appropriate migration pattern.</p></li><li><h3>Validate</h3><p>Test security, functionality, performance and operational readiness.</p></li><li><h3>Optimize</h3><p>Improve cost, performance, architecture and operating practices.</p></li></ol>
-</div></section>
-<section class="s tint" id="assessment"><div class="w">
-<div class="sh"><h2>Run a Cloud Readiness Assessment</h2><p>Select a transformation profile and run a simulated assessment across discovery, readiness, migration planning, modernization, validation and optimization.</p></div>
-<div class="demo">
-<div class="demo-h"><div><div class="demo-t">Cloud Federations <span>Cloud Readiness</span> Console</div><div class="demo-s">Migration · Modernization · Security · Cost · Operations</div></div><div class="demo-st" id="overall">READY</div></div>
-<div class="cfg"><div><p class="l">Transformation profile</p><div class="modes"><button class="mode active" id="m1" onclick="choose('Data Center Exit')" type="button">Data Center Exit</button><button class="mode" id="m2" onclick="choose('Application Modernization')" type="button">App Modernization</button><button class="mode" id="m3" onclick="choose('Hybrid Cloud')" type="button">Hybrid Cloud</button></div></div><div><p class="l">Cloud options</p><div class="cfgv">AWS · Azure · GCP</div></div><div><p class="l">Assessment scope</p><div class="cfgv">Apps + Infra + Data + Operations</div></div></div><div class="acts"><button class="b run" id="run" onclick="runPOC()" type="button">Run Assessment</button><button class="b ln rst" onclick="resetPOC()" type="button">Reset</button><a class="b ln" href="/connect-with-us/">Start a Real Cloud Assessment</a></div>
-<div class="stages">
-<div class="stage" id="s1"><div class="stage-h"><span class="idx">01</span><span id="ss1">Waiting</span></div><h3>Discover</h3><p>Inventory simulated workloads, infrastructure and dependencies.</p><div aria-hidden="true" class="track"><div class="bar" id="b1"></div></div></div>
-<div class="stage" id="s2"><div class="stage-h"><span class="idx">02</span><span id="ss2">Waiting</span></div><h3>Assess</h3><p>Evaluate cloud readiness, migration complexity and risk.</p><div aria-hidden="true" class="track"><div class="bar" id="b2"></div></div></div>
-<div class="stage" id="s3"><div class="stage-h"><span class="idx">03</span><span id="ss3">Waiting</span></div><h3>Plan</h3><p>Map migration strategies, cloud targets and transformation waves.</p><div aria-hidden="true" class="track"><div class="bar" id="b3"></div></div></div>
-<div class="stage" id="s4"><div class="stage-h"><span class="idx">04</span><span id="ss4">Waiting</span></div><h3>Modernize</h3><p>Identify cloud-native, automation and architecture opportunities.</p><div aria-hidden="true" class="track"><div class="bar" id="b4"></div></div></div>
-<div class="stage" id="s5"><div class="stage-h"><span class="idx">05</span><span id="ss5">Waiting</span></div><h3>Validate</h3><p>Review security, testing and operational-readiness requirements.</p><div aria-hidden="true" class="track"><div class="bar" id="b5"></div></div></div>
-<div class="stage" id="s6"><div class="stage-h"><span class="idx">06</span><span id="ss6">Waiting</span></div><h3>Optimize</h3><p>Prioritize cost, performance and continuous-improvement actions.</p><div aria-hidden="true" class="track"><div class="bar" id="b6"></div></div></div>
-</div>
-<div class="nums"><div><div class="v" id="mv1">—</div><div class="l">Workloads Reviewed</div></div><div><div class="v" id="mv2">—</div><div class="l">Dependencies</div></div><div><div class="v" id="mv3">—</div><div class="l">Migration Waves</div></div><div><div class="v" id="mv4">—</div><div class="l">Priority Actions</div></div></div>
-<div class="finds"><h4 class="sub-t">Cloud Findings</h4><div class="finds-g">
-<div class="find"><p class="l">Rehost candidates</p><strong id="f1">—</strong><span id="fd1">Awaiting readiness assessment</span></div>
-<div class="find"><p class="l">Modernization candidates</p><strong id="f2">—</strong><span id="fd2">Awaiting architecture analysis</span></div>
-<div class="find"><p class="l">Security / compliance gaps</p><strong id="f3">—</strong><span id="fd3">Awaiting validation</span></div>
-<div class="find"><p class="l">Optimization opportunities</p><strong id="f4">—</strong><span id="fd4">Awaiting optimization stage</span></div>
-</div></div>
-<div class="rds"><h4 class="sub-t">Cloud Readiness</h4>
-<div class="rd"><span class="rl">Migration readiness</span><div aria-hidden="true" class="track"><div class="bar" id="r1"></div></div><span class="rv" id="rv1">—</span></div>
-<div class="rd"><span class="rl">Architecture readiness</span><div aria-hidden="true" class="track"><div class="bar" id="r2"></div></div><span class="rv" id="rv2">—</span></div>
-<div class="rd"><span class="rl">Security readiness</span><div aria-hidden="true" class="track"><div class="bar" id="r3"></div></div><span class="rv" id="rv3">—</span></div>
-<div class="rd"><span class="rl">Operations readiness</span><div aria-hidden="true" class="track"><div class="bar" id="r4"></div></div><span class="rv" id="rv4">—</span></div>
-</div>
-<div class="summ"><h4 class="sub-t">Assessment Summary</h4><div class="pending" id="summary">Run the assessment to compile a cloud transformation summary.</div></div>
-<div class="log"><h4 class="sub-t">Assessment Activity</h4><div aria-label="Activity" aria-live="polite" class="logbox" id="log" role="log" tabindex="0"><div class="log-line">Cloud readiness assessment ready.</div><div class="log-line muted">Choose a transformation profile and run the simulation.</div></div></div>
-<div class="note">This demo runs on simulated data in your browser.</div>
-</div>
-</div></section>
-<section class="cta"><div class="w"><h2>Plan the move. Modernize deliberately. Optimize continuously.</h2><p>Build a cloud transformation roadmap around your workloads, provider choices, security requirements, modernization opportunities and operating model.</p><p class="btns"><a class="b" href="/connect-with-us/">Start a Cloud Assessment</a></p></div></section>
-</main>
-<footer class="foot"><div class="w fg"><div class="fa"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><address>3615 Chain Bridge Road<br>Fairfax, VA 22030</address><p><a href="tel:+17035926493">+1 (703) 592-6493</a><br><a href="tel:+18884877801">+1 (888) 487-7801</a></p><ul class="certs"><li><img src="/assets/img/badge-cmmc.webp" width="72" height="72" alt="CMMC Level 2" loading="lazy"></li><li><img src="/assets/img/badge-cmmi.webp" width="72" height="72" alt="CMMI Level 2" loading="lazy"></li><li><img src="/assets/img/badge-iso.webp" width="72" height="72" alt="ISO 27001" loading="lazy"></li></ul></div>
-<div><h2>Cloud Services</h2><ul><li><a href="/cloud-services/aws-service/">AWS Service</a></li><li><a href="/cloud-services/azure-service/">Azure Service</a></li><li><a href="/cloud-services/hybrid-cloud/">Hybrid Cloud</a></li><li><a href="/cloud-services/microservices/">Microservices</a></li><li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li><li><a href="/cloud-services/machine-learning/">Machine Learning</a></li><li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li></ul></div>
-<div><h2>Products</h2><ul><li><a href="/products/cloudfedsai/">cloudfedsAI</a></li><li><a href="/products/x2cloud/">x2Cloud</a></li><li><a href="/products/vschool/">vSchool</a></li><li><a href="/products/resilientlifeline/">resilientLifeline</a></li></ul><h2>Minerals</h2><ul><li><a href="/mines/">Mineral Sources</a></li></ul></div>
-<div><h2>Company</h2><ul><li><a href="/case-studies/">Case Studies</a></li><li><a href="/home/customers/">Customers</a></li><li><a href="/white-papers/">White Papers</a></li><li><a href="/white-papers/blogs/">Blogs</a></li><li><a href="/jobs/">Jobs</a></li><li><a href="/connect-with-us/">Connect with us</a></li></ul></div>
-<div><h2>Email</h2><ul><li><a href="mailto:sales@cloudfeds.com">sales@cloudfeds.com</a></li><li><a href="mailto:info@cloudfeds.com">info@cloudfeds.com</a></li><li><a href="mailto:jobs@cloudfeds.com">jobs@cloudfeds.com</a></li><li><a href="mailto:mines@cloudfeds.com">mines@cloudfeds.com</a></li></ul><h2>Follow</h2><ul><li><a href="https://www.linkedin.com/company/cloud-federations/" rel="noopener">LinkedIn</a></li><li><a href="https://www.facebook.com/profile.php?id=61558166520279" rel="noopener">Facebook</a></li></ul></div></div>
-<div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.5.3</span><span><a href="/privacy/">Privacy</a></span></div></footer>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cloud Services | Cloud Federations</title>
+    <meta name="description" content="Cloud Federations provides a comprehensive cloud-services approach for transitioning on-premises infrastructure and applications to cloud environments. Plan…">
+    <link rel="canonical" href="https://www.cloudfeds.com/cloud-services/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Cloud Federations">
+    <meta property="og:title" content="Cloud Services | Cloud Federations">
+    <meta property="og:description" content="Cloud Federations provides a comprehensive cloud-services approach for transitioning on-premises infrastructure and applications to cloud environments. Plan…">
+    <meta property="og:url" content="https://www.cloudfeds.com/cloud-services/">
+    <meta property="og:image" content="https://www.cloudfeds.com/assets/share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#7600b6">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="preload" href="/assets/jost.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/site.css?v=1.5.4"><script src="/assets/config.js?v=1.5.4" defer></script><script src="/assets/site.js?v=1.5.4" defer></script></head>
+  <body class="p-cloud-services"><a class="skip" href="#main">Skip to content</a><header class="top">
+      <div class="hb"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><nav class="nav" aria-label="Main">
+          <ul>
+            <li class="has"><a href="/" class="t">Home</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Home menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop">
+                <ul>
+                  <li><a href="/home/infrastructure-transformation/"><b>Infrastructure Transformation</b><span>Landing zones, automation and platform engineering</span></a></li>
+                  <li><a href="/home/application-modernization/"><b>Application Modernization</b><span>Assess, refactor and re-architect applications</span></a></li>
+                  <li><a href="/home/customers/"><b>Customers</b><span>Who we work with, and how an engagement runs</span></a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="has"><a href="/cloud-services/" class="t cur" aria-current="page">Cloud Services</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Cloud Services menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop wide">
+                <ul>
+                  <li><a href="/cloud-services/aws-service/"><b>AWS Service</b><span>Serverless, containers and managed data</span></a></li>
+                  <li><a href="/cloud-services/azure-service/"><b>Azure Service</b><span>Migration, modernization and resilience</span></a></li>
+                  <li><a href="/cloud-services/hybrid-cloud/"><b>Hybrid Cloud</b><span>The right environment for each workload</span></a></li>
+                  <li><a href="/cloud-services/microservices/"><b>Microservices</b><span>Smaller, independent, resilient services</span></a></li>
+                  <li><a href="/cloud-services/devsecops-pipeline/"><b>DevSecOps Pipeline</b><span>Security inside every release</span></a></li>
+                  <li><a href="/cloud-services/machine-learning/"><b>Machine Learning</b><span>Models for prediction and optimization</span></a></li>
+                  <li><a href="/cloud-services/infrastructure-automation/"><b>Infrastructure Automation</b><span>Terraform, CloudFormation and Ansible</span></a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="has"><a href="/products/" class="t">Products</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Products menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop">
+                <ul>
+                  <li><a href="/products/cloudfedsai/"><b>cloudfedsAI</b><span>Data engineering, governance and AI orchestration</span></a></li>
+                  <li><a href="/products/x2cloud/"><b>x2Cloud</b><span>Multi-cloud cost visibility and optimization</span></a></li>
+                  <li><a href="/products/vschool/"><b>vSchool</b><span>The hybrid classroom, powered by LLMs</span></a></li>
+                  <li><a href="/products/resilientlifeline/"><b>resilientLifeline</b><span>Predictive resilience for critical infrastructure</span></a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="has"><a href="/case-studies/" class="t">Case Studies</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Case Studies menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop">
+                <ul>
+                  <li><a href="/case-studies/bcbs/"><b>BCBS</b><span>Healthcare claims processing on AWS</span></a></li>
+                  <li><a href="/case-studies/liberty-mutual/"><b>Liberty Mutual</b><span>Serverless application delivery</span></a></li>
+                  <li><a href="/case-studies/nielsen/"><b>Nielsen</b><span>Big data with AWS Lambda</span></a></li>
+                  <li><a href="/case-studies/investment-firm/"><b>Investment Firm</b><span>Secure, automated AWS platform</span></a></li>
+                  <li><a href="/case-studies/coca-cola/"><b>Coca-Cola Andina</b><span>Data lake, analytics and machine learning</span></a></li>
+                </ul>
+              </div>
+            </li>
+            <li><a href="/mines/" class="t">Mineral Sources</a></li>
+            <li class="has"><a href="/white-papers/" class="t">White Papers</a><button type="button" class="tg" aria-expanded="false" aria-label="Show White Papers menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop">
+                <ul>
+                  <li><a href="/white-papers/"><b>White Papers</b><span>Guides and technical papers</span></a></li>
+                  <li><a href="/white-papers/blogs/"><b>Blogs</b><span>Short reads from our engineers</span></a></li>
+                </ul>
+              </div>
+            </li>
+            <li><a href="/jobs/" class="t">Jobs</a></li>
+            <li><a href="/connect-with-us/" class="b">Connect with us</a></li>
+          </ul>
+        </nav><button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><i></i><i></i></button></div>
+      <nav class="drawer" id="drawer" aria-label="Mobile" hidden>
+        <details>
+          <summary>Home</summary>
+          <ul>
+            <li><a href="/">Home page</a></li>
+            <li><a href="/home/infrastructure-transformation/">Infrastructure Transformation</a></li>
+            <li><a href="/home/application-modernization/">Application Modernization</a></li>
+            <li><a href="/home/customers/">Customers</a></li>
+          </ul>
+        </details>
+        <details open>
+          <summary>Cloud Services</summary>
+          <ul>
+            <li><a href="/cloud-services/" aria-current="page">Overview</a></li>
+            <li><a href="/cloud-services/aws-service/">AWS Service</a></li>
+            <li><a href="/cloud-services/azure-service/">Azure Service</a></li>
+            <li><a href="/cloud-services/hybrid-cloud/">Hybrid Cloud</a></li>
+            <li><a href="/cloud-services/microservices/">Microservices</a></li>
+            <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
+            <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
+            <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary>Products</summary>
+          <ul>
+            <li><a href="/products/">Overview</a></li>
+            <li><a href="/products/cloudfedsai/">cloudfedsAI</a></li>
+            <li><a href="/products/x2cloud/">x2Cloud</a></li>
+            <li><a href="/products/vschool/">vSchool</a></li>
+            <li><a href="/products/resilientlifeline/">resilientLifeline</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary>Case Studies</summary>
+          <ul>
+            <li><a href="/case-studies/">Overview</a></li>
+            <li><a href="/case-studies/bcbs/">BCBS</a></li>
+            <li><a href="/case-studies/liberty-mutual/">Liberty Mutual</a></li>
+            <li><a href="/case-studies/nielsen/">Nielsen</a></li>
+            <li><a href="/case-studies/investment-firm/">Investment Firm</a></li>
+            <li><a href="/case-studies/coca-cola/">Coca-Cola Andina</a></li>
+          </ul>
+        </details><a href="/mines/" class="solo">Mineral Sources</a><details>
+          <summary>White Papers</summary>
+          <ul>
+            <li><a href="/white-papers/">White Papers</a></li>
+            <li><a href="/white-papers/blogs/">Blogs</a></li>
+          </ul>
+        </details><a href="/jobs/" class="solo">Jobs</a><a href="/connect-with-us/" class="b">Connect with us</a></nav>
+    </header>
+    <main id="main">
+      <div class="hero f-service">
+        <div class="w hg">
+          <div class="hc">
+            <h1>Move to cloud with a <em>clear path from strategy to operations.</em></h1>
+            <p class="lead">Cloud Federations provides a comprehensive cloud-services approach for transitioning on-premises infrastructure and applications to cloud environments. <strong>Plan the migration, choose the right cloud, modernize where it creates value, protect workloads and continuously optimize the environment.</strong></p>
+            <p class="btns"><a class="b" href="#assessment">Run a Cloud Readiness Assessment</a><a class="b ln" href="/connect-with-us/">Request a demo</a></p>
+          </div>
+          <div class="orbs" aria-hidden="true">
+            <div class="o big pic"><svg viewBox="0 0 200 200"><path d="M56 146h92a34 34 0 0 0 4-67.800A52 52 0 0 0 52 72a37 37 0 0 0 4 74z"/><path d="M100 128V92M84 106l16-16 16 16"/><circle cx="60" cy="170" r="11" fill="#ff00cf" stroke="none"/><circle cx="100" cy="176" r="11" fill="#56e245" stroke="none"/><circle cx="140" cy="170" r="11" fill="#a4d9ff" stroke="none"/></svg></div><i class="o a"></i><i class="o c"></i><i class="o d"></i></div>
+        </div>
+      </div>
+      <div class="w">
+        <ol class="flow n4">
+          <li><b>Assess &amp; Plan</b><span>Infrastructure, workloads, business priorities</span></li>
+          <li><b>Migrate</b><span>Applications, infrastructure and data</span></li>
+          <li><b>Modernize</b><span>Cloud-native architecture and delivery</span></li>
+          <li><b>Secure &amp; Optimize</b><span>Performance, cost, operations and improvement</span></li>
+        </ol>
+      </div>
+      <div class="w">
+        <ul class="tags" aria-label="Technologies">
+          <li>AWS</li>
+          <li>Azure</li>
+          <li>GCP</li>
+          <li>Hybrid Cloud</li>
+          <li>Microservices</li>
+          <li>DevSecOps</li>
+          <li>Machine Learning</li>
+          <li>Infrastructure Automation</li>
+        </ul>
+      </div>
+      <section class="shotw">
+
+        <div class="w">
+
+          <figure class="shot">
+
+            <div class="si"><img src="/assets/img/scene-network.webp" srcset="/assets/img/scene-network-s.webp 1000w, /assets/img/scene-network.webp 1600w" sizes="(max-width:1290px) 95vw, 1240px" width="1600" height="900" alt="A world map with glowing links between regions and panels for networking, security and monitoring" style="object-position:42%" loading="lazy"></div>
+
+            <figcaption>Regions, networks, security and monitoring, planned as one environment.</figcaption>
+
+          </figure>
+
+        </div>
+      </section>
+      <section class="s">
+
+        <div class="w">
+
+          <div class="sh">
+
+            <h2>Cloud services across the transformation lifecycle</h2>
+
+            <p>Bring provider expertise, modernization, automation, security and cloud operations together under one transformation approach.</p>
+
+          </div>
+
+          <div class="tiles n9">
+
+            <article>
+
+              <p class="lab">AWS</p>
+
+              <h3>AWS Services</h3>
+
+              <p>Plan, migrate, modernize and optimize workloads using AWS cloud capabilities.</p><a class="more" href="/cloud-services/aws-service/">Explore AWS Services</a></article>
+
+            <article>
+
+              <p class="lab">Azure</p>
+
+              <h3>Azure Services</h3>
+
+              <p>Build and transform cloud environments using Microsoft Azure services and operating patterns.</p><a class="more" href="/cloud-services/azure-service/">Explore Azure Services</a></article>
+
+            <article>
+
+              <p class="lab">Hybrid</p>
+
+              <h3>Hybrid Cloud</h3>
+
+              <p>Connect cloud and existing infrastructure to support flexible workload placement and operations.</p><a class="more" href="/cloud-services/hybrid-cloud/">Explore Hybrid Cloud</a></article>
+
+            <article>
+
+              <p class="lab">Architecture</p>
+
+              <h3>Microservices</h3>
+
+              <p>Modernize applications with cloud-native, service-oriented architecture and scalable delivery patterns.</p><a class="more" href="/cloud-services/microservices/">Explore Microservices</a></article>
+
+            <article>
+
+              <p class="lab">Delivery</p>
+
+              <h3>DevSecOps Pipeline</h3>
+
+              <p>Integrate automation and security throughout software delivery to improve speed and confidence.</p><a class="more" href="/cloud-services/devsecops-pipeline/">Explore DevSecOps</a></article>
+
+            <article>
+
+              <p class="lab">Intelligence</p>
+
+              <h3>Machine Learning</h3>
+
+              <p>Turn cloud-scale data into predictive models, optimization opportunities and actionable intelligence.</p><a class="more" href="/cloud-services/machine-learning/">Explore Machine Learning</a></article>
+
+            <article>
+
+              <p class="lab">Automation</p>
+
+              <h3>Infrastructure Automation</h3>
+
+              <p>Use Infrastructure as Code and automation to improve repeatability, scalability and operational efficiency.</p><a class="more" href="/cloud-services/infrastructure-automation/">Explore Infrastructure Automation</a></article>
+
+            <article>
+
+              <p class="lab">Migration</p>
+
+              <h3>Cloud Migration</h3>
+
+              <p>Choose rehosting, refactoring or rebuilding approaches based on workload needs and transformation goals.</p><a class="more" href="#assessment">Assess Migration Readiness</a></article>
+
+            <article>
+
+              <p class="lab">Operations</p>
+
+              <h3>Optimize &amp; Improve</h3>
+
+              <p>Continuously review cloud resources, performance, costs, architecture and operating practices.</p><a class="more" href="/connect-with-us/">Talk to Cloud Federations</a></article>
+
+          </div>
+
+        </div>
+      </section>
+      <section class="s deep">
+
+        <div class="w">
+
+          <div class="sh">
+
+            <h2>A complete cloud migration and modernization approach</h2>
+
+            <p>Cloud transformation is more than moving workloads. Planning, provider selection, cloud-native design, secure data migration, application migration, testing, optimization, training and continuous improvement all contribute to sustainable outcomes.</p>
+
+          </div>
+
+          <div class="rows n10">
+
+            <article>
+
+              <h3>Expert Planning</h3>
+
+              <p>Assess current infrastructure, identify workloads and build a migration plan around business needs.</p>
+
+            </article>
+
+            <article>
+
+              <h3>Cloud Provider Choice</h3>
+
+              <p>Select AWS, Azure or GCP according to workload, integration and performance requirements.</p>
+
+            </article>
+
+            <article>
+
+              <h3>Cloud-Native Design</h3>
+
+              <p>Modernize with patterns such as microservices, serverless computing and containerization where appropriate.</p>
+
+            </article>
+
+            <article>
+
+              <h3>Secure Data Migration</h3>
+
+              <p>Develop a strategy for secure, efficient data transfer while minimizing disruption and downtime.</p>
+
+            </article>
+
+            <article>
+
+              <h3>Flexible Application Migration</h3>
+
+              <p>Apply rehosting, refactoring or rebuilding based on application needs and desired cloud benefits.</p>
+
+            </article>
+
+            <article>
+
+              <h3>Security-First Approach</h3>
+
+              <p>Integrate security practices and compliance measures into the cloud environment.</p>
+
+            </article>
+
+            <article>
+
+              <h3>Rigorous Testing</h3>
+
+              <p>Validate migrated workloads before go-live to confirm performance and expected behavior.</p>
+
+            </article>
+
+            <article>
+
+              <h3>Cost Optimization</h3>
+
+              <p>Monitor and optimize cloud resources to improve performance and reduce unnecessary cost.</p>
+
+            </article>
+
+            <article>
+
+              <h3>Training &amp; Support</h3>
+
+              <p>Prepare teams to manage, operate and troubleshoot the transformed cloud environment.</p>
+
+            </article>
+
+            <article>
+
+              <h3>Continuous Improvement</h3>
+
+              <p>Refine cloud architecture and processes as business needs and technology continue to evolve.</p>
+
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+      <section class="s">
+
+        <div class="w">
+
+          <div class="sh">
+
+            <h2>From discovery to continuous cloud improvement</h2>
+
+            <p>A structured journey reduces uncertainty and creates clear decision points throughout transformation.</p>
+
+          </div>
+
+          <ol class="path n6">
+
+            <li><h3>Discover</h3>
+
+              <p>Inventory infrastructure, applications, data and dependencies.</p>
+
+            </li>
+
+            <li><h3>Assess</h3>
+
+              <p>Evaluate readiness, risks, migration options and cloud fit.</p>
+
+            </li>
+
+            <li><h3>Plan</h3>
+
+              <p>Define target cloud, waves, architecture and controls.</p>
+
+            </li>
+
+            <li><h3>Migrate</h3>
+
+              <p>Move workloads and data using the appropriate migration pattern.</p>
+
+            </li>
+
+            <li><h3>Validate</h3>
+
+              <p>Test security, functionality, performance and operational readiness.</p>
+
+            </li>
+
+            <li><h3>Optimize</h3>
+
+              <p>Improve cost, performance, architecture and operating practices.</p>
+
+            </li>
+
+          </ol>
+
+        </div>
+      </section>
+      <section class="s tint" id="assessment">
+
+        <div class="w">
+
+          <div class="sh">
+
+            <h2>Run a Cloud Readiness Assessment</h2>
+
+            <p>Select a transformation profile and run a simulated assessment across discovery, readiness, migration planning, modernization, validation and optimization.</p>
+
+          </div>
+
+          <div class="demo">
+
+            <div class="demo-h">
+
+              <div>
+
+                <div class="demo-t">Cloud Federations <span>Cloud Readiness</span> Console</div>
+
+                <div class="demo-s">Migration · Modernization · Security · Cost · Operations</div>
+
+              </div>
+
+              <div class="demo-st" id="overall">READY</div>
+
+            </div>
+
+            <div class="cfg">
+
+              <div>
+
+                <p class="l">Transformation profile</p>
+
+                <div class="modes"><button class="mode active" id="m1" onclick="choose('Data Center Exit')" type="button">Data Center Exit</button><button class="mode" id="m2" onclick="choose('Application Modernization')" type="button">App Modernization</button><button class="mode" id="m3" onclick="choose('Hybrid Cloud')" type="button">Hybrid Cloud</button></div>
+
+              </div>
+
+              <div>
+
+                <p class="l">Cloud options</p>
+
+                <div class="cfgv">AWS · Azure · GCP</div>
+
+              </div>
+
+              <div>
+
+                <p class="l">Assessment scope</p>
+
+                <div class="cfgv">Apps + Infra + Data + Operations</div>
+
+              </div>
+
+            </div>
+
+            <div class="acts"><button class="b run" id="run" onclick="runPOC()" type="button">Run Assessment</button><button class="b ln rst" onclick="resetPOC()" type="button">Reset</button><a class="b ln" href="/connect-with-us/">Start a Real Cloud Assessment</a></div>
+
+            <div class="stages">
+
+              <div class="stage" id="s1">
+
+                <div class="stage-h"><span class="idx">01</span><span id="ss1">Waiting</span></div>
+
+                <h3>Discover</h3>
+
+                <p>Inventory simulated workloads, infrastructure and dependencies.</p>
+
+                <div aria-hidden="true" class="track">
+
+                  <div class="bar" id="b1">
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="stage" id="s2">
+
+                <div class="stage-h"><span class="idx">02</span><span id="ss2">Waiting</span></div>
+
+                <h3>Assess</h3>
+
+                <p>Evaluate cloud readiness, migration complexity and risk.</p>
+
+                <div aria-hidden="true" class="track">
+
+                  <div class="bar" id="b2">
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="stage" id="s3">
+
+                <div class="stage-h"><span class="idx">03</span><span id="ss3">Waiting</span></div>
+
+                <h3>Plan</h3>
+
+                <p>Map migration strategies, cloud targets and transformation waves.</p>
+
+                <div aria-hidden="true" class="track">
+
+                  <div class="bar" id="b3">
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="stage" id="s4">
+
+                <div class="stage-h"><span class="idx">04</span><span id="ss4">Waiting</span></div>
+
+                <h3>Modernize</h3>
+
+                <p>Identify cloud-native, automation and architecture opportunities.</p>
+
+                <div aria-hidden="true" class="track">
+
+                  <div class="bar" id="b4">
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="stage" id="s5">
+
+                <div class="stage-h"><span class="idx">05</span><span id="ss5">Waiting</span></div>
+
+                <h3>Validate</h3>
+
+                <p>Review security, testing and operational-readiness requirements.</p>
+
+                <div aria-hidden="true" class="track">
+
+                  <div class="bar" id="b5">
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="stage" id="s6">
+
+                <div class="stage-h"><span class="idx">06</span><span id="ss6">Waiting</span></div>
+
+                <h3>Optimize</h3>
+
+                <p>Prioritize cost, performance and continuous-improvement actions.</p>
+
+                <div aria-hidden="true" class="track">
+
+                  <div class="bar" id="b6">
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="nums">
+
+              <div>
+
+                <div class="v" id="mv1">—</div>
+
+                <div class="l">Workloads Reviewed</div>
+
+              </div>
+
+              <div>
+
+                <div class="v" id="mv2">—</div>
+
+                <div class="l">Dependencies</div>
+
+              </div>
+
+              <div>
+
+                <div class="v" id="mv3">—</div>
+
+                <div class="l">Migration Waves</div>
+
+              </div>
+
+              <div>
+
+                <div class="v" id="mv4">—</div>
+
+                <div class="l">Priority Actions</div>
+
+              </div>
+
+            </div>
+
+            <div class="finds">
+
+              <h4 class="sub-t">Cloud Findings</h4>
+
+              <div class="finds-g">
+
+                <div class="find">
+
+                  <p class="l">Rehost candidates</p><strong id="f1">—</strong><span id="fd1">Awaiting readiness assessment</span></div>
+
+                <div class="find">
+
+                  <p class="l">Modernization candidates</p><strong id="f2">—</strong><span id="fd2">Awaiting architecture analysis</span></div>
+
+                <div class="find">
+
+                  <p class="l">Security / compliance gaps</p><strong id="f3">—</strong><span id="fd3">Awaiting validation</span></div>
+
+                <div class="find">
+
+                  <p class="l">Optimization opportunities</p><strong id="f4">—</strong><span id="fd4">Awaiting optimization stage</span></div>
+
+              </div>
+
+            </div>
+
+            <div class="rds">
+
+              <h4 class="sub-t">Cloud Readiness</h4>
+
+              <div class="rd"><span class="rl">Migration readiness</span><div aria-hidden="true" class="track">
+
+                  <div class="bar" id="r1">
+
+                  </div>
+
+                </div><span class="rv" id="rv1">—</span></div>
+
+              <div class="rd"><span class="rl">Architecture readiness</span><div aria-hidden="true" class="track">
+
+                  <div class="bar" id="r2">
+
+                  </div>
+
+                </div><span class="rv" id="rv2">—</span></div>
+
+              <div class="rd"><span class="rl">Security readiness</span><div aria-hidden="true" class="track">
+
+                  <div class="bar" id="r3">
+
+                  </div>
+
+                </div><span class="rv" id="rv3">—</span></div>
+
+              <div class="rd"><span class="rl">Operations readiness</span><div aria-hidden="true" class="track">
+
+                  <div class="bar" id="r4">
+
+                  </div>
+
+                </div><span class="rv" id="rv4">—</span></div>
+
+            </div>
+
+            <div class="summ">
+
+              <h4 class="sub-t">Assessment Summary</h4>
+
+              <div class="pending" id="summary">Run the assessment to compile a cloud transformation summary.</div>
+
+            </div>
+
+            <div class="log">
+
+              <h4 class="sub-t">Assessment Activity</h4>
+
+              <div aria-label="Activity" aria-live="polite" class="logbox" id="log" role="log" tabindex="0">
+
+                <div class="log-line">Cloud readiness assessment ready.</div>
+
+                <div class="log-line muted">Choose a transformation profile and run the simulation.</div>
+
+              </div>
+
+            </div>
+
+            <div class="note">This demo runs on simulated data in your browser.</div>
+
+          </div>
+
+        </div>
+      </section>
+      <section class="cta">
+
+        <div class="w">
+
+          <h2>Plan the move. Modernize deliberately. Optimize continuously.</h2>
+
+          <p>Build a cloud transformation roadmap around your workloads, provider choices, security requirements, modernization opportunities and operating model.</p>
+
+          <p class="btns"><a class="b" href="/connect-with-us/">Start a Cloud Assessment</a></p>
+
+        </div>
+      </section>
+    </main>
+    <footer class="foot">
+      <div class="w fg">
+        <div class="fa"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><address>3615 Chain Bridge Road<br>Fairfax, VA 22030</address>
+          <p><a href="tel:+17035926493">+1 (703) 592-6493</a><br><a href="tel:+18884877801">+1 (888) 487-7801</a></p>
+          <ul class="certs">
+            <li><img src="/assets/img/badge-cmmc.webp" width="72" height="72" alt="CMMC Level 2" loading="lazy"></li>
+            <li><img src="/assets/img/badge-cmmi.webp" width="72" height="72" alt="CMMI Level 2" loading="lazy"></li>
+            <li><img src="/assets/img/badge-iso.webp" width="72" height="72" alt="ISO 27001" loading="lazy"></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Cloud Services</h2>
+          <ul>
+            <li><a href="/cloud-services/aws-service/">AWS Service</a></li>
+            <li><a href="/cloud-services/azure-service/">Azure Service</a></li>
+            <li><a href="/cloud-services/hybrid-cloud/">Hybrid Cloud</a></li>
+            <li><a href="/cloud-services/microservices/">Microservices</a></li>
+            <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
+            <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
+            <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Products</h2>
+          <ul>
+            <li><a href="/products/cloudfedsai/">cloudfedsAI</a></li>
+            <li><a href="/products/x2cloud/">x2Cloud</a></li>
+            <li><a href="/products/vschool/">vSchool</a></li>
+            <li><a href="/products/resilientlifeline/">resilientLifeline</a></li>
+          </ul>
+          <h2>Minerals</h2>
+          <ul>
+            <li><a href="/mines/">Mineral Sources</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/home/customers/">Customers</a></li>
+            <li><a href="/white-papers/">White Papers</a></li>
+            <li><a href="/white-papers/blogs/">Blogs</a></li>
+            <li><a href="/jobs/">Jobs</a></li>
+            <li><a href="/connect-with-us/">Connect with us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Email</h2>
+          <ul>
+            <li><a href="mailto:sales@cloudfeds.com">sales@cloudfeds.com</a></li>
+            <li><a href="mailto:info@cloudfeds.com">info@cloudfeds.com</a></li>
+            <li><a href="mailto:jobs@cloudfeds.com">jobs@cloudfeds.com</a></li>
+            <li><a href="mailto:mines@cloudfeds.com">mines@cloudfeds.com</a></li>
+          </ul>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="https://www.linkedin.com/company/cloud-federations/" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61558166520279" rel="noopener">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.5.4</span><span><a href="/privacy/">Privacy</a></span></div>
+    </footer>
 <script>
 let profile="Data Center Exit",running=false;const wait=ms=>new Promise(r=>setTimeout(r,ms));
 function log(x,c=""){let l=document.getElementById("log"),d=document.createElement("div");d.className="log-line "+c;d.textContent=x;l.appendChild(d);l.scrollTop=l.scrollHeight}
@@ -70,4 +801,5 @@ await stage(6,["Analyzing simulated cost and utilization signals...","Prioritizi
 let s=document.getElementById("summary");s.classList.remove("pending");s.textContent="Cloud transformation summary: 84 simulated workloads and 219 dependencies were reviewed. The assessment identified 31 rehost candidates, 22 modernization candidates, six migration waves, seven security or compliance gaps and 18 optimization opportunities. Recommended next steps are to validate provider and architecture decisions, sequence workloads by dependency, remediate high-priority security gaps, test migrated workloads and establish continuous cost and performance optimization.";
 log("Cloud transformation summary compiled.","success");log("Assessment simulation completed successfully.","success");document.getElementById("overall").textContent="COMPLETE";document.getElementById("run").textContent="Assessment Complete";running=false}
 function resetPOC(write=true){running=false;for(let i=1;i<=6;i++){document.getElementById("s"+i).classList.remove("running","complete");document.getElementById("ss"+i).textContent="Waiting";document.getElementById("b"+i).style.width="0"}["mv1","mv2","mv3","mv4","f1","f2","f3","f4"].forEach(x=>document.getElementById(x).textContent="—");document.getElementById("fd1").textContent="Awaiting readiness assessment";document.getElementById("fd2").textContent="Awaiting architecture analysis";document.getElementById("fd3").textContent="Awaiting validation";document.getElementById("fd4").textContent="Awaiting optimization stage";for(let i=1;i<=4;i++){document.getElementById("r"+i).style.width="0";document.getElementById("rv"+i).textContent="—"}let s=document.getElementById("summary");s.classList.add("pending");s.textContent="Run the assessment to compile a cloud transformation summary.";document.getElementById("overall").textContent="READY";document.getElementById("run").textContent="Run Assessment";if(write){document.getElementById("log").innerHTML="";log("Cloud readiness assessment reset.");log("Choose a transformation profile and run the simulation.","muted")}}
-</script></body></html>
+</script></body>
+</html>

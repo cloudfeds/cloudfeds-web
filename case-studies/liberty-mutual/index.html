@@ -1,126 +1,676 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Liberty Mutual | Cloud Federations</title><meta name="description" content="Cloud Federations partnered with Liberty Mutual to move away from traditional on-premises infrastructure and adopt a serverless architecture on AWS, reducing…"><link rel="canonical" href="https://www.cloudfeds.com/case-studies/liberty-mutual/"><meta property="og:type" content="website"><meta property="og:site_name" content="Cloud Federations"><meta property="og:title" content="Liberty Mutual | Cloud Federations"><meta property="og:description" content="Cloud Federations partnered with Liberty Mutual to move away from traditional on-premises infrastructure and adopt a serverless architecture on AWS, reducing…"><meta property="og:url" content="https://www.cloudfeds.com/case-studies/liberty-mutual/"><meta property="og:image" content="https://www.cloudfeds.com/assets/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#7600b6"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="preload" href="/assets/jost.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/site.css?v=1.5.3"><script src="/assets/config.js?v=1.5.3" defer></script><script src="/assets/site.js?v=1.5.3" defer></script></head>
-<body class="p-case-studies-liberty-mutual"><a class="skip" href="#main">Skip to content</a><header class="top"><div class="hb"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><nav class="nav" aria-label="Main"><ul><li class="has"><a href="/" class="t">Home</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Home menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/home/infrastructure-transformation/"><b>Infrastructure Transformation</b><span>Landing zones, automation and platform engineering</span></a></li><li><a href="/home/application-modernization/"><b>Application Modernization</b><span>Assess, refactor and re-architect applications</span></a></li><li><a href="/home/customers/"><b>Customers</b><span>Who we work with, and how an engagement runs</span></a></li></ul></div></li><li class="has"><a href="/cloud-services/" class="t">Cloud Services</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Cloud Services menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop wide"><ul><li><a href="/cloud-services/aws-service/"><b>AWS Service</b><span>Serverless, containers and managed data</span></a></li><li><a href="/cloud-services/azure-service/"><b>Azure Service</b><span>Migration, modernization and resilience</span></a></li><li><a href="/cloud-services/hybrid-cloud/"><b>Hybrid Cloud</b><span>The right environment for each workload</span></a></li><li><a href="/cloud-services/microservices/"><b>Microservices</b><span>Smaller, independent, resilient services</span></a></li><li><a href="/cloud-services/devsecops-pipeline/"><b>DevSecOps Pipeline</b><span>Security inside every release</span></a></li><li><a href="/cloud-services/machine-learning/"><b>Machine Learning</b><span>Models for prediction and optimization</span></a></li><li><a href="/cloud-services/infrastructure-automation/"><b>Infrastructure Automation</b><span>Terraform, CloudFormation and Ansible</span></a></li></ul></div></li><li class="has"><a href="/products/" class="t">Products</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Products menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/products/cloudfedsai/"><b>cloudfedsAI</b><span>Data engineering, governance and AI orchestration</span></a></li><li><a href="/products/x2cloud/"><b>x2Cloud</b><span>Multi-cloud cost visibility and optimization</span></a></li><li><a href="/products/vschool/"><b>vSchool</b><span>The hybrid classroom, powered by LLMs</span></a></li><li><a href="/products/resilientlifeline/"><b>resilientLifeline</b><span>Predictive resilience for critical infrastructure</span></a></li></ul></div></li><li class="has"><a href="/case-studies/" class="t cur">Case Studies</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Case Studies menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/case-studies/bcbs/"><b>BCBS</b><span>Healthcare claims processing on AWS</span></a></li><li><a href="/case-studies/liberty-mutual/" aria-current="page"><b>Liberty Mutual</b><span>Serverless application delivery</span></a></li><li><a href="/case-studies/nielsen/"><b>Nielsen</b><span>Big data with AWS Lambda</span></a></li><li><a href="/case-studies/investment-firm/"><b>Investment Firm</b><span>Secure, automated AWS platform</span></a></li><li><a href="/case-studies/coca-cola/"><b>Coca-Cola Andina</b><span>Data lake, analytics and machine learning</span></a></li></ul></div></li><li><a href="/mines/" class="t">Mineral Sources</a></li><li class="has"><a href="/white-papers/" class="t">White Papers</a><button type="button" class="tg" aria-expanded="false" aria-label="Show White Papers menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop"><ul><li><a href="/white-papers/"><b>White Papers</b><span>Guides and technical papers</span></a></li><li><a href="/white-papers/blogs/"><b>Blogs</b><span>Short reads from our engineers</span></a></li></ul></div></li><li><a href="/jobs/" class="t">Jobs</a></li><li><a href="/connect-with-us/" class="b">Connect with us</a></li></ul></nav><button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><i></i><i></i></button></div>
-<nav class="drawer" id="drawer" aria-label="Mobile" hidden><details><summary>Home</summary><ul><li><a href="/">Home page</a></li><li><a href="/home/infrastructure-transformation/">Infrastructure Transformation</a></li><li><a href="/home/application-modernization/">Application Modernization</a></li><li><a href="/home/customers/">Customers</a></li></ul></details><details><summary>Cloud Services</summary><ul><li><a href="/cloud-services/">Overview</a></li><li><a href="/cloud-services/aws-service/">AWS Service</a></li><li><a href="/cloud-services/azure-service/">Azure Service</a></li><li><a href="/cloud-services/hybrid-cloud/">Hybrid Cloud</a></li><li><a href="/cloud-services/microservices/">Microservices</a></li><li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li><li><a href="/cloud-services/machine-learning/">Machine Learning</a></li><li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li></ul></details><details><summary>Products</summary><ul><li><a href="/products/">Overview</a></li><li><a href="/products/cloudfedsai/">cloudfedsAI</a></li><li><a href="/products/x2cloud/">x2Cloud</a></li><li><a href="/products/vschool/">vSchool</a></li><li><a href="/products/resilientlifeline/">resilientLifeline</a></li></ul></details><details open><summary>Case Studies</summary><ul><li><a href="/case-studies/">Overview</a></li><li><a href="/case-studies/bcbs/">BCBS</a></li><li><a href="/case-studies/liberty-mutual/" aria-current="page">Liberty Mutual</a></li><li><a href="/case-studies/nielsen/">Nielsen</a></li><li><a href="/case-studies/investment-firm/">Investment Firm</a></li><li><a href="/case-studies/coca-cola/">Coca-Cola Andina</a></li></ul></details><a href="/mines/" class="solo">Mineral Sources</a><details><summary>White Papers</summary><ul><li><a href="/white-papers/">White Papers</a></li><li><a href="/white-papers/blogs/">Blogs</a></li></ul></details><a href="/jobs/" class="solo">Jobs</a><a href="/connect-with-us/" class="b">Connect with us</a></nav></header>
-<main id="main"><div class="hero f-case"><div class="w hg"><div class="hc"><nav class="crumb" aria-label="Breadcrumb"><a href="/case-studies/">Case Studies</a><span aria-hidden="true">/</span><span>Liberty Mutual</span></nav><h1>From server management to <em>serverless momentum.</em></h1><p class="lead">Cloud Federations partnered with Liberty Mutual to move away from traditional on-premises infrastructure and adopt a <strong>serverless architecture on AWS</strong>, reducing operational overhead and giving engineering teams more room to move quickly.</p><p class="btns"><a class="b" href="#transformation">Explore the Transformation</a><a class="b ln" href="/connect-with-us/">Request a demo</a></p></div><div class="orbs" aria-hidden="true"><div class="o big lg"><img src="/assets/img/logo-liberty.webp" alt="Liberty Mutual"></div><i class="o a"></i><i class="o c"></i><i class="o d"></i></div></div></div><div class="w"><ol class="flow n4"><li><b>Challenge</b><span>Rising operational cost and manual server management</span></li><li><b>Strategy</b><span>Move toward serverless architecture on AWS</span></li><li><b>Core technology</b><span>AWS Lambda replaces manual server provisioning and scaling</span></li><li><b>Outcome</b><span>Lower cost, faster delivery and increased engineering agility</span></li></ol></div><div class="w"><ul class="tags" aria-label="Technologies"><li>AWS</li><li>AWS Lambda</li><li>Serverless Architecture</li><li>Cloud Migration</li><li>Operational Efficiency</li><li>Developer Agility</li></ul></div>
-<section class="s"><div class="w">
-<div class="sh"><h2>The challenge and serverless response</h2><p>The goal was to reduce the operational burden of traditional infrastructure, so engineering teams could focus on delivery and innovation.</p></div>
-<div class="duo n2"><article><p class="lab">Challenge</p><h3>Traditional infrastructure slowed delivery</h3><p>Rising operational costs and manual server-management tasks created friction for engineering teams and slowed time to market.</p><ul><li>Manual server provisioning</li><li>Ongoing patching and scaling effort</li><li>Higher operational overhead</li><li>Reduced development agility</li></ul></article><article><p class="lab">Solution</p><h3>Adopt a serverless AWS architecture</h3><p>Cloud Federations helped Liberty Mutual shift infrastructure responsibilities toward managed AWS serverless services, centered on AWS Lambda.</p><ul><li>AWS serverless architecture</li><li>AWS Lambda</li><li>Reduced server management</li><li>Automatic scaling model</li><li>Greater engineering focus</li></ul></article></div>
-</div></section>
-<section class="s deep"><div class="w">
-<div class="sh"><h2>What changed in the operating model</h2><p>The value came from changing how infrastructure responsibilities were handled, not simply from moving servers to another location.</p></div>
-<div class="plain n3"><article><p class="lab">Remove toil</p><h3>Less server management</h3><p>Serverless functions reduced the need for manual provisioning, patching and capacity management.</p></article><article><p class="lab">Focus engineering</p><h3>More time for application work</h3><p>Offloading infrastructure management gave development teams more room to focus on core business capabilities.</p></article><article><p class="lab">Iterate faster</p><h3>Shorter feedback loops</h3><p>A serverless approach supported faster experimentation, iteration and application delivery.</p></article></div>
-</div></section>
-<section class="s"><div class="w">
-<div class="sh"><h2>Reported outcomes</h2><p>The move improved cost, time to market and engineering agility.</p></div>
-<div class="plain n3"><article><p class="lab">Cost</p><h3>Reduced operational cost</h3><p>Removing server-management work and using serverless resource consumption contributed to cost savings.</p></article><article><p class="lab">Speed</p><h3>Faster time to market</h3><p>Streamlined development and less infrastructure friction helped teams create and iterate on applications faster.</p></article><article><p class="lab">Agility</p><h3>Greater engineering agility</h3><p>Teams gained more freedom to experiment with new ideas and improve existing applications quickly.</p></article></div>
-</div></section>
-<section class="s tint" id="reference-architecture"><div class="w">
-<div class="sh"><h2>Reference Architecture</h2><p>An illustrative serverless architecture that moves application execution away from manually managed servers and toward AWS Lambda, with scaling and infrastructure operations handled by the cloud platform.</p></div>
-<div class="ref"><article><p class="lab">Demand</p><h3>Applications &amp; Business Events</h3><p>User activity, business processes and application events create work that needs to be executed.</p><ul><li>Application requests</li><li>Business events</li><li>Integration-driven work</li></ul></article><article class="on"><p class="lab">Serverless Runtime</p><h3>AWS Lambda</h3><p>Application functions execute without the engineering team manually provisioning, patching or scaling servers.</p><ul><li>Function-based execution</li><li>Platform-managed infrastructure</li><li>Automatic scaling behavior</li><li>Reduced server-management toil</li></ul></article><article><p class="lab">Business Capability</p><h3>Application Services &amp; Integrations</h3><p>Serverless functions support business logic, application workflows and integrations while teams focus more effort on delivering business value.</p><ul><li>Business logic</li><li>Application workflows</li><li>System integrations</li></ul></article></div><ul class="refc"><li><b>Platform-managed scale</b><span>Capacity management shifts away from manual server operations.</span></li><li><b>Lower operations toil</b><span>Less provisioning, patching and infrastructure maintenance for development teams.</span></li><li><b>Faster delivery</b><span>Engineering teams can spend more time building and iterating on applications.</span></li></ul>
-</div></section>
-<section class="s tint" id="transformation"><div class="w">
-<div class="sh"><h2>Explore the Serverless Transformation</h2><p>Step through the case study from the legacy operating model to AWS serverless delivery and see how the architecture and business outcomes evolve.</p></div>
-<div class="demo">
-<div class="demo-h">
-<div>
-<div class="demo-t">Cloud Federations <span>Transformation Story</span></div>
-<div class="demo-s">Liberty Mutual · AWS Serverless Architecture</div>
-</div>
-<div class="demo-st" id="storyStatus">CHALLENGE</div>
-</div>
-<div class="timeline">
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Liberty Mutual | Cloud Federations</title>
+    <meta name="description" content="Cloud Federations partnered with Liberty Mutual to move away from traditional on-premises infrastructure and adopt a serverless architecture on AWS, reducing…">
+    <link rel="canonical" href="https://www.cloudfeds.com/case-studies/liberty-mutual/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Cloud Federations">
+    <meta property="og:title" content="Liberty Mutual | Cloud Federations">
+    <meta property="og:description" content="Cloud Federations partnered with Liberty Mutual to move away from traditional on-premises infrastructure and adopt a serverless architecture on AWS, reducing…">
+    <meta property="og:url" content="https://www.cloudfeds.com/case-studies/liberty-mutual/">
+    <meta property="og:image" content="https://www.cloudfeds.com/assets/share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#7600b6">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="preload" href="/assets/jost.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/site.css?v=1.5.4"><script src="/assets/config.js?v=1.5.4" defer></script><script src="/assets/site.js?v=1.5.4" defer></script></head>
+  <body class="p-case-studies-liberty-mutual"><a class="skip" href="#main">Skip to content</a><header class="top">
+      <div class="hb"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><nav class="nav" aria-label="Main">
+          <ul>
+            <li class="has"><a href="/" class="t">Home</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Home menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop">
+                <ul>
+                  <li><a href="/home/infrastructure-transformation/"><b>Infrastructure Transformation</b><span>Landing zones, automation and platform engineering</span></a></li>
+                  <li><a href="/home/application-modernization/"><b>Application Modernization</b><span>Assess, refactor and re-architect applications</span></a></li>
+                  <li><a href="/home/customers/"><b>Customers</b><span>Who we work with, and how an engagement runs</span></a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="has"><a href="/cloud-services/" class="t">Cloud Services</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Cloud Services menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop wide">
+                <ul>
+                  <li><a href="/cloud-services/aws-service/"><b>AWS Service</b><span>Serverless, containers and managed data</span></a></li>
+                  <li><a href="/cloud-services/azure-service/"><b>Azure Service</b><span>Migration, modernization and resilience</span></a></li>
+                  <li><a href="/cloud-services/hybrid-cloud/"><b>Hybrid Cloud</b><span>The right environment for each workload</span></a></li>
+                  <li><a href="/cloud-services/microservices/"><b>Microservices</b><span>Smaller, independent, resilient services</span></a></li>
+                  <li><a href="/cloud-services/devsecops-pipeline/"><b>DevSecOps Pipeline</b><span>Security inside every release</span></a></li>
+                  <li><a href="/cloud-services/machine-learning/"><b>Machine Learning</b><span>Models for prediction and optimization</span></a></li>
+                  <li><a href="/cloud-services/infrastructure-automation/"><b>Infrastructure Automation</b><span>Terraform, CloudFormation and Ansible</span></a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="has"><a href="/products/" class="t">Products</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Products menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop">
+                <ul>
+                  <li><a href="/products/cloudfedsai/"><b>cloudfedsAI</b><span>Data engineering, governance and AI orchestration</span></a></li>
+                  <li><a href="/products/x2cloud/"><b>x2Cloud</b><span>Multi-cloud cost visibility and optimization</span></a></li>
+                  <li><a href="/products/vschool/"><b>vSchool</b><span>The hybrid classroom, powered by LLMs</span></a></li>
+                  <li><a href="/products/resilientlifeline/"><b>resilientLifeline</b><span>Predictive resilience for critical infrastructure</span></a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="has"><a href="/case-studies/" class="t cur">Case Studies</a><button type="button" class="tg" aria-expanded="false" aria-label="Show Case Studies menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop">
+                <ul>
+                  <li><a href="/case-studies/bcbs/"><b>BCBS</b><span>Healthcare claims processing on AWS</span></a></li>
+                  <li><a href="/case-studies/liberty-mutual/" aria-current="page"><b>Liberty Mutual</b><span>Serverless application delivery</span></a></li>
+                  <li><a href="/case-studies/nielsen/"><b>Nielsen</b><span>Big data with AWS Lambda</span></a></li>
+                  <li><a href="/case-studies/investment-firm/"><b>Investment Firm</b><span>Secure, automated AWS platform</span></a></li>
+                  <li><a href="/case-studies/coca-cola/"><b>Coca-Cola Andina</b><span>Data lake, analytics and machine learning</span></a></li>
+                </ul>
+              </div>
+            </li>
+            <li><a href="/mines/" class="t">Mineral Sources</a></li>
+            <li class="has"><a href="/white-papers/" class="t">White Papers</a><button type="button" class="tg" aria-expanded="false" aria-label="Show White Papers menu"><svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop">
+                <ul>
+                  <li><a href="/white-papers/"><b>White Papers</b><span>Guides and technical papers</span></a></li>
+                  <li><a href="/white-papers/blogs/"><b>Blogs</b><span>Short reads from our engineers</span></a></li>
+                </ul>
+              </div>
+            </li>
+            <li><a href="/jobs/" class="t">Jobs</a></li>
+            <li><a href="/connect-with-us/" class="b">Connect with us</a></li>
+          </ul>
+        </nav><button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><i></i><i></i></button></div>
+      <nav class="drawer" id="drawer" aria-label="Mobile" hidden>
+        <details>
+          <summary>Home</summary>
+          <ul>
+            <li><a href="/">Home page</a></li>
+            <li><a href="/home/infrastructure-transformation/">Infrastructure Transformation</a></li>
+            <li><a href="/home/application-modernization/">Application Modernization</a></li>
+            <li><a href="/home/customers/">Customers</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary>Cloud Services</summary>
+          <ul>
+            <li><a href="/cloud-services/">Overview</a></li>
+            <li><a href="/cloud-services/aws-service/">AWS Service</a></li>
+            <li><a href="/cloud-services/azure-service/">Azure Service</a></li>
+            <li><a href="/cloud-services/hybrid-cloud/">Hybrid Cloud</a></li>
+            <li><a href="/cloud-services/microservices/">Microservices</a></li>
+            <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
+            <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
+            <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
+          </ul>
+        </details>
+        <details>
+          <summary>Products</summary>
+          <ul>
+            <li><a href="/products/">Overview</a></li>
+            <li><a href="/products/cloudfedsai/">cloudfedsAI</a></li>
+            <li><a href="/products/x2cloud/">x2Cloud</a></li>
+            <li><a href="/products/vschool/">vSchool</a></li>
+            <li><a href="/products/resilientlifeline/">resilientLifeline</a></li>
+          </ul>
+        </details>
+        <details open>
+          <summary>Case Studies</summary>
+          <ul>
+            <li><a href="/case-studies/">Overview</a></li>
+            <li><a href="/case-studies/bcbs/">BCBS</a></li>
+            <li><a href="/case-studies/liberty-mutual/" aria-current="page">Liberty Mutual</a></li>
+            <li><a href="/case-studies/nielsen/">Nielsen</a></li>
+            <li><a href="/case-studies/investment-firm/">Investment Firm</a></li>
+            <li><a href="/case-studies/coca-cola/">Coca-Cola Andina</a></li>
+          </ul>
+        </details><a href="/mines/" class="solo">Mineral Sources</a><details>
+          <summary>White Papers</summary>
+          <ul>
+            <li><a href="/white-papers/">White Papers</a></li>
+            <li><a href="/white-papers/blogs/">Blogs</a></li>
+          </ul>
+        </details><a href="/jobs/" class="solo">Jobs</a><a href="/connect-with-us/" class="b">Connect with us</a></nav>
+    </header>
+    <main id="main">
+      <div class="hero f-case">
+        <div class="w hg">
+          <div class="hc">
+            <nav class="crumb" aria-label="Breadcrumb"><a href="/case-studies/">Case Studies</a><span aria-hidden="true">/</span><span>Liberty Mutual</span></nav>
+            <h1>From server management to <em>serverless momentum.</em></h1>
+            <p class="lead">Cloud Federations partnered with Liberty Mutual to move away from traditional on-premises infrastructure and adopt a <strong>serverless architecture on AWS</strong>, reducing operational overhead and giving engineering teams more room to move quickly.</p>
+            <p class="btns"><a class="b" href="#transformation">Explore the Transformation</a><a class="b ln" href="/connect-with-us/">Request a demo</a></p>
+          </div>
+          <div class="orbs" aria-hidden="true">
+            <div class="o big lg"><img src="/assets/img/logo-liberty.webp" alt="Liberty Mutual"></div><i class="o a"></i><i class="o c"></i><i class="o d"></i></div>
+        </div>
+      </div>
+      <div class="w">
+        <ol class="flow n4">
+          <li><b>Challenge</b><span>Rising operational cost and manual server management</span></li>
+          <li><b>Strategy</b><span>Move toward serverless architecture on AWS</span></li>
+          <li><b>Core technology</b><span>AWS Lambda replaces manual server provisioning and scaling</span></li>
+          <li><b>Outcome</b><span>Lower cost, faster delivery and increased engineering agility</span></li>
+        </ol>
+      </div>
+      <div class="w">
+        <ul class="tags" aria-label="Technologies">
+          <li>AWS</li>
+          <li>AWS Lambda</li>
+          <li>Serverless Architecture</li>
+          <li>Cloud Migration</li>
+          <li>Operational Efficiency</li>
+          <li>Developer Agility</li>
+        </ul>
+      </div>
+      <section class="s">
+
+        <div class="w">
+
+          <div class="sh">
+
+            <h2>The challenge and serverless response</h2>
+
+            <p>The goal was to reduce the operational burden of traditional infrastructure, so engineering teams could focus on delivery and innovation.</p>
+
+          </div>
+
+          <div class="duo n2">
+
+            <article>
+
+              <p class="lab">Challenge</p>
+
+              <h3>Traditional infrastructure slowed delivery</h3>
+
+              <p>Rising operational costs and manual server-management tasks created friction for engineering teams and slowed time to market.</p>
+
+              <ul>
+
+                <li>Manual server provisioning</li>
+
+                <li>Ongoing patching and scaling effort</li>
+
+                <li>Higher operational overhead</li>
+
+                <li>Reduced development agility</li>
+
+              </ul>
+
+            </article>
+
+            <article>
+
+              <p class="lab">Solution</p>
+
+              <h3>Adopt a serverless AWS architecture</h3>
+
+              <p>Cloud Federations helped Liberty Mutual shift infrastructure responsibilities toward managed AWS serverless services, centered on AWS Lambda.</p>
+
+              <ul>
+
+                <li>AWS serverless architecture</li>
+
+                <li>AWS Lambda</li>
+
+                <li>Reduced server management</li>
+
+                <li>Automatic scaling model</li>
+
+                <li>Greater engineering focus</li>
+
+              </ul>
+
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+      <section class="s deep">
+
+        <div class="w">
+
+          <div class="sh">
+
+            <h2>What changed in the operating model</h2>
+
+            <p>The value came from changing how infrastructure responsibilities were handled, not simply from moving servers to another location.</p>
+
+          </div>
+
+          <div class="plain n3">
+
+            <article>
+
+              <p class="lab">Remove toil</p>
+
+              <h3>Less server management</h3>
+
+              <p>Serverless functions reduced the need for manual provisioning, patching and capacity management.</p>
+
+            </article>
+
+            <article>
+
+              <p class="lab">Focus engineering</p>
+
+              <h3>More time for application work</h3>
+
+              <p>Offloading infrastructure management gave development teams more room to focus on core business capabilities.</p>
+
+            </article>
+
+            <article>
+
+              <p class="lab">Iterate faster</p>
+
+              <h3>Shorter feedback loops</h3>
+
+              <p>A serverless approach supported faster experimentation, iteration and application delivery.</p>
+
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+      <section class="s">
+
+        <div class="w">
+
+          <div class="sh">
+
+            <h2>Reported outcomes</h2>
+
+            <p>The move improved cost, time to market and engineering agility.</p>
+
+          </div>
+
+          <div class="plain n3">
+
+            <article>
+
+              <p class="lab">Cost</p>
+
+              <h3>Reduced operational cost</h3>
+
+              <p>Removing server-management work and using serverless resource consumption contributed to cost savings.</p>
+
+            </article>
+
+            <article>
+
+              <p class="lab">Speed</p>
+
+              <h3>Faster time to market</h3>
+
+              <p>Streamlined development and less infrastructure friction helped teams create and iterate on applications faster.</p>
+
+            </article>
+
+            <article>
+
+              <p class="lab">Agility</p>
+
+              <h3>Greater engineering agility</h3>
+
+              <p>Teams gained more freedom to experiment with new ideas and improve existing applications quickly.</p>
+
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+      <section class="s tint" id="reference-architecture">
+
+        <div class="w">
+
+          <div class="sh">
+
+            <h2>Reference Architecture</h2>
+
+            <p>An illustrative serverless architecture that moves application execution away from manually managed servers and toward AWS Lambda, with scaling and infrastructure operations handled by the cloud platform.</p>
+
+          </div>
+
+          <div class="ref">
+
+            <article>
+
+              <p class="lab">Demand</p>
+
+              <h3>Applications &amp; Business Events</h3>
+
+              <p>User activity, business processes and application events create work that needs to be executed.</p>
+
+              <ul>
+
+                <li>Application requests</li>
+
+                <li>Business events</li>
+
+                <li>Integration-driven work</li>
+
+              </ul>
+
+            </article>
+
+            <article class="on">
+
+              <p class="lab">Serverless Runtime</p>
+
+              <h3>AWS Lambda</h3>
+
+              <p>Application functions execute without the engineering team manually provisioning, patching or scaling servers.</p>
+
+              <ul>
+
+                <li>Function-based execution</li>
+
+                <li>Platform-managed infrastructure</li>
+
+                <li>Automatic scaling behavior</li>
+
+                <li>Reduced server-management toil</li>
+
+              </ul>
+
+            </article>
+
+            <article>
+
+              <p class="lab">Business Capability</p>
+
+              <h3>Application Services &amp; Integrations</h3>
+
+              <p>Serverless functions support business logic, application workflows and integrations while teams focus more effort on delivering business value.</p>
+
+              <ul>
+
+                <li>Business logic</li>
+
+                <li>Application workflows</li>
+
+                <li>System integrations</li>
+
+              </ul>
+
+            </article>
+
+          </div>
+
+          <ul class="refc">
+
+            <li><b>Platform-managed scale</b><span>Capacity management shifts away from manual server operations.</span></li>
+
+            <li><b>Lower operations toil</b><span>Less provisioning, patching and infrastructure maintenance for development teams.</span></li>
+
+            <li><b>Faster delivery</b><span>Engineering teams can spend more time building and iterating on applications.</span></li>
+
+          </ul>
+
+        </div>
+      </section>
+      <section class="s tint" id="transformation">
+
+        <div class="w">
+
+          <div class="sh">
+
+            <h2>Explore the Serverless Transformation</h2>
+
+            <p>Step through the case study from the legacy operating model to AWS serverless delivery and see how the architecture and business outcomes evolve.</p>
+
+          </div>
+
+          <div class="demo">
+
+            <div class="demo-h">
+
+              <div>
+
+                <div class="demo-t">Cloud Federations <span>Transformation Story</span></div>
+
+                <div class="demo-s">Liberty Mutual · AWS Serverless Architecture</div>
+
+              </div>
+
+              <div class="demo-st" id="storyStatus">CHALLENGE</div>
+
+            </div>
+
+            <div class="timeline">
 <button class="tstep active" onclick="showStory(0)" type="button"><b>00</b><span>Challenge</span></button>
 <button class="tstep" onclick="showStory(1)" type="button"><b>01</b><span>Assess</span></button>
 <button class="tstep" onclick="showStory(2)" type="button"><b>02</b><span>Shift</span></button>
 <button class="tstep" onclick="showStory(3)" type="button"><b>03</b><span>Serverless</span></button>
 <button class="tstep" onclick="showStory(4)" type="button"><b>04</b><span>Outcomes</span></button>
-</div>
-<div class="runbar">
+
+            </div>
+
+            <div class="runbar">
 <button class="b run" id="storyRunBtn" onclick="runTransformation()" type="button">Run Transformation</button>
 <button class="b ln rst" onclick="resetTransformation()" type="button">Reset</button>
-<div aria-hidden="true" class="track"><div class="bar" id="storyProgress"></div></div>
-<div class="runst" id="storyRunState">READY</div>
-</div>
-<div class="panes">
-<div class="pane">
-<div class="idx" id="storyPhase">STARTING POINT</div>
-<h3 id="storyTitle">Server management consumed engineering capacity</h3>
-<p id="storyText"> The traditional on-premises environment carried rising operational cost and required significant manual effort for server provisioning, patching and scaling. </p>
-<ul class="pts" id="storyPoints">
-<li>Infrastructure operations required substantial manual effort.</li>
-<li>Server management reduced development agility.</li>
-<li>Application delivery and iteration were slower.</li>
-</ul>
-<h4 class="sub-t">Technology / operating model at this stage</h4>
-<div class="chips" id="storyStack">
+
+              <div aria-hidden="true" class="track">
+
+                <div class="bar" id="storyProgress">
+
+                </div>
+
+              </div>
+
+              <div class="runst" id="storyRunState">READY</div>
+
+            </div>
+
+            <div class="panes">
+
+              <div class="pane">
+
+                <div class="idx" id="storyPhase">STARTING POINT</div>
+
+                <h3 id="storyTitle">Server management consumed engineering capacity</h3>
+
+                <p id="storyText"> The traditional on-premises environment carried rising operational cost and required significant manual effort for server provisioning, patching and scaling. </p>
+
+                <ul class="pts" id="storyPoints">
+
+                  <li>Infrastructure operations required substantial manual effort.</li>
+
+                  <li>Server management reduced development agility.</li>
+
+                  <li>Application delivery and iteration were slower.</li>
+
+                </ul>
+
+                <h4 class="sub-t">Technology / operating model at this stage</h4>
+
+                <div class="chips" id="storyStack">
 <span class="stackchip">Traditional On-Premises Infrastructure</span>
-</div>
-</div>
-<div class="pane">
-<h4 class="sub-t">Before → After Architecture</h4>
-<div class="ba">
-<div class="state">
+
+                </div>
+
+              </div>
+
+              <div class="pane">
+
+                <h4 class="sub-t">Before → After Architecture</h4>
+
+                <div class="ba">
+
+                  <div class="state">
 <small>BEFORE</small>
 <strong>Server-Centric Infrastructure</strong>
-<p>Provisioning, patching, scaling and server management required ongoing manual work.</p>
-</div>
-<div aria-hidden="true" class="arrow">→</div>
-<div class="state">
+
+                    <p>Provisioning, patching, scaling and server management required ongoing manual work.</p>
+
+                  </div>
+
+                  <div aria-hidden="true" class="arrow">→</div>
+
+                  <div class="state">
 <small>AFTER</small>
 <strong id="afterTitle">AWS Serverless Foundation</strong>
-<p id="afterText">Infrastructure responsibility shifts toward managed serverless execution and automatic scaling.</p>
-</div>
-</div>
-<h4 class="sub-t">Architecture view</h4>
-<div class="archs">
-<div class="archcol">
-<h3>Application Delivery</h3>
-<div class="pill" id="archApp">Traditional application deployment</div>
-<div class="pill" id="archDev">Manual server operations</div>
-</div>
-<div class="archcol">
-<h3>Cloud Runtime</h3>
-<div class="pill" id="archRuntime">Server-based capacity</div>
-<div class="pill" id="archScale">Manual scaling responsibility</div>
-</div>
-</div>
-</div>
-</div>
-<div class="impact">
-<h4 class="sub-t">Business Outcome Map</h4>
-<div class="impactg">
-<div class="impactitem" id="impact1">
+
+                    <p id="afterText">Infrastructure responsibility shifts toward managed serverless execution and automatic scaling.</p>
+
+                  </div>
+
+                </div>
+
+                <h4 class="sub-t">Architecture view</h4>
+
+                <div class="archs">
+
+                  <div class="archcol">
+
+                    <h3>Application Delivery</h3>
+
+                    <div class="pill" id="archApp">Traditional application deployment</div>
+
+                    <div class="pill" id="archDev">Manual server operations</div>
+
+                  </div>
+
+                  <div class="archcol">
+
+                    <h3>Cloud Runtime</h3>
+
+                    <div class="pill" id="archRuntime">Server-based capacity</div>
+
+                    <div class="pill" id="archScale">Manual scaling responsibility</div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="impact">
+
+              <h4 class="sub-t">Business Outcome Map</h4>
+
+              <div class="impactg">
+
+                <div class="impactitem" id="impact1">
 <small>COST</small>
 <strong>Operational Cost ↓</strong>
 <span>Less server-management overhead and more efficient resource use.</span>
-</div>
-<div class="impactitem" id="impact2">
+
+                </div>
+
+                <div class="impactitem" id="impact2">
 <small>SPEED</small>
 <strong>Time to Market ↑</strong>
 <span>Faster application creation and iteration.</span>
-</div>
-<div class="impactitem" id="impact3">
+
+                </div>
+
+                <div class="impactitem" id="impact3">
 <small>AGILITY</small>
 <strong>Engineering Agility ↑</strong>
 <span>More freedom to experiment and deliver business value quickly.</span>
-</div>
-</div>
-</div>
-</div>
-</div></section>
-<section class="s tint"><div class="w">
-<div class="sh"><h2>Why serverless changed the development model</h2><p>The effect reinforced itself: as teams experimented with serverless, they found they could deliver value to business partners more quickly.</p></div>
-<blockquote class="q"><p>Serverless accelerated engineering teams and supported faster delivery of value to business partners.</p><footer>Paraphrased from the customer’s own words.</footer></blockquote>
-</div></section>
-<section class="cta"><div class="w"><h2>Reduce infrastructure toil and give engineering teams more room to move</h2><p>Assess where serverless architecture can simplify operations, reduce infrastructure overhead and improve application delivery velocity.</p><p class="btns"><a class="b" href="/connect-with-us/">Start a Serverless Assessment</a></p></div></section>
-</main>
-<footer class="foot"><div class="w fg"><div class="fa"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><address>3615 Chain Bridge Road<br>Fairfax, VA 22030</address><p><a href="tel:+17035926493">+1 (703) 592-6493</a><br><a href="tel:+18884877801">+1 (888) 487-7801</a></p><ul class="certs"><li><img src="/assets/img/badge-cmmc.webp" width="72" height="72" alt="CMMC Level 2" loading="lazy"></li><li><img src="/assets/img/badge-cmmi.webp" width="72" height="72" alt="CMMI Level 2" loading="lazy"></li><li><img src="/assets/img/badge-iso.webp" width="72" height="72" alt="ISO 27001" loading="lazy"></li></ul></div>
-<div><h2>Cloud Services</h2><ul><li><a href="/cloud-services/aws-service/">AWS Service</a></li><li><a href="/cloud-services/azure-service/">Azure Service</a></li><li><a href="/cloud-services/hybrid-cloud/">Hybrid Cloud</a></li><li><a href="/cloud-services/microservices/">Microservices</a></li><li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li><li><a href="/cloud-services/machine-learning/">Machine Learning</a></li><li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li></ul></div>
-<div><h2>Products</h2><ul><li><a href="/products/cloudfedsai/">cloudfedsAI</a></li><li><a href="/products/x2cloud/">x2Cloud</a></li><li><a href="/products/vschool/">vSchool</a></li><li><a href="/products/resilientlifeline/">resilientLifeline</a></li></ul><h2>Minerals</h2><ul><li><a href="/mines/">Mineral Sources</a></li></ul></div>
-<div><h2>Company</h2><ul><li><a href="/case-studies/">Case Studies</a></li><li><a href="/home/customers/">Customers</a></li><li><a href="/white-papers/">White Papers</a></li><li><a href="/white-papers/blogs/">Blogs</a></li><li><a href="/jobs/">Jobs</a></li><li><a href="/connect-with-us/">Connect with us</a></li></ul></div>
-<div><h2>Email</h2><ul><li><a href="mailto:sales@cloudfeds.com">sales@cloudfeds.com</a></li><li><a href="mailto:info@cloudfeds.com">info@cloudfeds.com</a></li><li><a href="mailto:jobs@cloudfeds.com">jobs@cloudfeds.com</a></li><li><a href="mailto:mines@cloudfeds.com">mines@cloudfeds.com</a></li></ul><h2>Follow</h2><ul><li><a href="https://www.linkedin.com/company/cloud-federations/" rel="noopener">LinkedIn</a></li><li><a href="https://www.facebook.com/profile.php?id=61558166520279" rel="noopener">Facebook</a></li></ul></div></div>
-<div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.5.3</span><span><a href="/privacy/">Privacy</a></span></div></footer>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+      <section class="s tint">
+
+        <div class="w">
+
+          <div class="sh">
+
+            <h2>Why serverless changed the development model</h2>
+
+            <p>The effect reinforced itself: as teams experimented with serverless, they found they could deliver value to business partners more quickly.</p>
+
+          </div>
+<blockquote class="q"><p>Serverless accelerated engineering teams and supported faster delivery of value to business partners.</p>
+
+          <footer>Paraphrased from the customer’s own words.</footer></blockquote>
+
+        </div>
+      </section>
+      <section class="cta">
+
+        <div class="w">
+
+          <h2>Reduce infrastructure toil and give engineering teams more room to move</h2>
+
+          <p>Assess where serverless architecture can simplify operations, reduce infrastructure overhead and improve application delivery velocity.</p>
+
+          <p class="btns"><a class="b" href="/connect-with-us/">Start a Serverless Assessment</a></p>
+
+        </div>
+      </section>
+    </main>
+    <footer class="foot">
+      <div class="w fg">
+        <div class="fa"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><address>3615 Chain Bridge Road<br>Fairfax, VA 22030</address>
+          <p><a href="tel:+17035926493">+1 (703) 592-6493</a><br><a href="tel:+18884877801">+1 (888) 487-7801</a></p>
+          <ul class="certs">
+            <li><img src="/assets/img/badge-cmmc.webp" width="72" height="72" alt="CMMC Level 2" loading="lazy"></li>
+            <li><img src="/assets/img/badge-cmmi.webp" width="72" height="72" alt="CMMI Level 2" loading="lazy"></li>
+            <li><img src="/assets/img/badge-iso.webp" width="72" height="72" alt="ISO 27001" loading="lazy"></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Cloud Services</h2>
+          <ul>
+            <li><a href="/cloud-services/aws-service/">AWS Service</a></li>
+            <li><a href="/cloud-services/azure-service/">Azure Service</a></li>
+            <li><a href="/cloud-services/hybrid-cloud/">Hybrid Cloud</a></li>
+            <li><a href="/cloud-services/microservices/">Microservices</a></li>
+            <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
+            <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
+            <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Products</h2>
+          <ul>
+            <li><a href="/products/cloudfedsai/">cloudfedsAI</a></li>
+            <li><a href="/products/x2cloud/">x2Cloud</a></li>
+            <li><a href="/products/vschool/">vSchool</a></li>
+            <li><a href="/products/resilientlifeline/">resilientLifeline</a></li>
+          </ul>
+          <h2>Minerals</h2>
+          <ul>
+            <li><a href="/mines/">Mineral Sources</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/home/customers/">Customers</a></li>
+            <li><a href="/white-papers/">White Papers</a></li>
+            <li><a href="/white-papers/blogs/">Blogs</a></li>
+            <li><a href="/jobs/">Jobs</a></li>
+            <li><a href="/connect-with-us/">Connect with us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Email</h2>
+          <ul>
+            <li><a href="mailto:sales@cloudfeds.com">sales@cloudfeds.com</a></li>
+            <li><a href="mailto:info@cloudfeds.com">info@cloudfeds.com</a></li>
+            <li><a href="mailto:jobs@cloudfeds.com">jobs@cloudfeds.com</a></li>
+            <li><a href="mailto:mines@cloudfeds.com">mines@cloudfeds.com</a></li>
+          </ul>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="https://www.linkedin.com/company/cloud-federations/" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61558166520279" rel="noopener">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.5.4</span><span><a href="/privacy/">Privacy</a></span></div>
+    </footer>
 <script>
 const stories = [
 {
@@ -286,4 +836,5 @@ function resetTransformation(){
   document.getElementById("storyRunState").textContent = "READY";
   document.getElementById("storyRunBtn").textContent = "Run Transformation";
 }
-</script></body></html>
+</script></body>
+</html>
