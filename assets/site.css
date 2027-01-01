@@ -148,8 +148,8 @@ article>p:not(.lab){color:var(--mut);margin-top:10px}article ul{margin-top:18px}
 /* 1.5.2: pictures. Every scene lifts off the page; added figures sit in a framed, centered panel. */
 .si{box-shadow:0 30px 60px -34px #2b0647a6,0 12px 24px -16px #7600b638}
 .ci{box-shadow:0 18px 34px -22px #2b064799}
-.shot.fig{max-width:960px;margin-inline:auto}
-.shot.fig.tall{max-width:600px}
+.shot.fig{max-width:820px;margin-inline:auto}
+.shot.fig.tall{max-width:440px}
 .shot.fig .si{position:relative;padding:10px;border:1.5px solid transparent;border-radius:28px;background:linear-gradient(160deg,var(--deep),#12041d) padding-box,linear-gradient(135deg,var(--mag),var(--vio) 48%,var(--sky)) border-box;box-shadow:0 44px 80px -44px #2b0647c4,0 20px 40px -24px #7600b670;transition:transform .45s cubic-bezier(.2,.9,.3,1),box-shadow .45s}
 .shot.fig .si img{width:100%;border-radius:18px}
 .shot.fig.win .si{padding-top:34px}
@@ -159,3 +159,10 @@ article>p:not(.lab){color:var(--mut);margin-top:10px}article ul{margin-top:18px}
 .shot.fig figcaption::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--mag);box-shadow:0 0 0 4px var(--pink);transform:translateY(-1px)}
 @media(prefers-reduced-motion:reduce){.shot.fig .si{transition:none}.shot.fig:hover .si{transform:none}}
 @media(max-width:620px){.si img.dg{aspect-ratio:auto;object-fit:contain}.shot.fig .si{padding:6px;border-radius:20px}.shot.fig.win .si{padding-top:26px}.shot.fig.win .si::before{left:14px;top:9px}.shot.fig .si img{border-radius:14px}.shot.fig figcaption{text-align:left;justify-content:flex-start}}
+
+/* 1.5.3: no brand circles behind added figures; a small logo badge sits on the frame instead */
+.shot.fig::before,.shot.fig::after{display:none}
+.shot.fig .fb{position:absolute;z-index:1;right:20px;top:20px;display:flex;align-items:center;gap:7px;padding:4px 11px 4px 5px;border-radius:999px;background:#fffffff0;color:var(--vio);font:600 .66rem/1 Jost,sans-serif;letter-spacing:.09em;text-transform:uppercase;box-shadow:0 8px 18px -10px #12041d}
+.shot.fig .fb svg{width:16px;height:16px;flex:none}
+.shot.fig.win .fb{top:6px;right:12px;padding:3px 10px 3px 4px}
+@media(max-width:620px){.shot.fig .fb{right:12px;top:12px;padding:4px}.shot.fig .fb b{display:none}.shot.fig.win .fb{top:3px;right:8px;padding:2px}.shot.fig.win .fb svg{width:14px;height:14px}}
