@@ -145,5 +145,17 @@ article>p:not(.lab){color:var(--mut);margin-top:10px}article ul{margin-top:18px}
 .chain{flex-direction:column;gap:14px}.chain li{text-align:left;padding:10px 0 10px 60px}.chain li::before{left:22px}.chain li+li::after{display:none}.demo{margin-inline:-10px;border-radius:22px}.cfg,.finds-g{grid-template-columns:1fr}.rd{grid-template-columns:1fr 52px}.rd .track{grid-row:2;grid-column:1/-1}.ba{grid-template-columns:1fr}.arrow{transform:rotate(90deg);justify-self:center}.pane{padding:20px}.inds{gap:18px}.inds .ph{box-shadow:0 0 0 6px var(--c);margin-bottom:22px}.els{grid-template-columns:1fr 1fr}.prods a{min-height:380px;padding:26px}.prods .pi,.prods a:nth-child(n) .pi{width:270px;height:270px}.logos{grid-template-columns:repeat(3,1fr);gap:14px}.agen{grid-template-columns:1fr}.cs a{grid-template-columns:72px 1fr;gap:8px 18px}.cs .lc{width:72px;height:72px}.cs .go{display:none}.cs a>p{grid-column:1/-1}.caplist a{grid-template-columns:40px 1fr;gap:4px 16px}.caplist i{width:34px;height:34px}.fg{grid-template-columns:1fr 1fr}.jh{flex-direction:column}.aside,.done{padding:26px}.btns .b{width:100%}.fed .tx small{display:none}.mh .pc{width:300px;right:-50px;top:-70px;box-shadow:0 0 0 12px var(--grn)}.mh .pc::after{display:none}.mh .w{padding:275px 0 56px;min-height:0}.mt thead th:nth-child(4){display:none}.mt tr{display:grid;grid-template-columns:1.25fr .7fr 1.2fr;border-bottom:1px solid var(--line);padding:14px 0}.mt thead tr{padding-top:0}.mt tbody th,.mt td,.mt thead th{border:0;padding:0 10px 0 0}.mt td:nth-child(4){grid-column:1/-1;margin-top:6px;font-size:var(--sm)}.ph1::after{width:84px;height:84px;right:24px;bottom:-34px}.ph1::before{width:260px;height:260px}.cta::before{width:170px;height:170px;right:-50px;top:auto;bottom:-90px}.cta .w{padding-bottom:104px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-/* 1.5.1: diagrams keep their whole picture on phones */
-@media(max-width:620px){.si img.dg{aspect-ratio:auto;object-fit:contain}}
+/* 1.5.2: pictures. Every scene lifts off the page; added figures sit in a framed, centered panel. */
+.si{box-shadow:0 30px 60px -34px #2b0647a6,0 12px 24px -16px #7600b638}
+.ci{box-shadow:0 18px 34px -22px #2b064799}
+.shot.fig{max-width:960px;margin-inline:auto}
+.shot.fig.tall{max-width:600px}
+.shot.fig .si{position:relative;padding:10px;border:1.5px solid transparent;border-radius:28px;background:linear-gradient(160deg,var(--deep),#12041d) padding-box,linear-gradient(135deg,var(--mag),var(--vio) 48%,var(--sky)) border-box;box-shadow:0 44px 80px -44px #2b0647c4,0 20px 40px -24px #7600b670;transition:transform .45s cubic-bezier(.2,.9,.3,1),box-shadow .45s}
+.shot.fig .si img{width:100%;border-radius:18px}
+.shot.fig.win .si{padding-top:34px}
+.shot.fig.win .si::before{content:"";position:absolute;left:20px;top:13px;width:46px;height:10px;background:radial-gradient(circle at 5px 5px,var(--mag) 4px,transparent 4.6px),radial-gradient(circle at 23px 5px,var(--sky) 4px,transparent 4.6px),radial-gradient(circle at 41px 5px,var(--grn) 4px,transparent 4.6px)}
+.shot.fig:hover .si{transform:translateY(-4px);box-shadow:0 52px 90px -44px #2b0647d9,0 24px 44px -24px #ff00cf55}
+.shot.fig figcaption{display:flex;gap:12px;align-items:baseline;justify-content:center;text-align:center;max-width:62ch;margin:20px auto 0;font-size:var(--sm)}
+.shot.fig figcaption::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--mag);box-shadow:0 0 0 4px var(--pink);transform:translateY(-1px)}
+@media(prefers-reduced-motion:reduce){.shot.fig .si{transition:none}.shot.fig:hover .si{transform:none}}
+@media(max-width:620px){.si img.dg{aspect-ratio:auto;object-fit:contain}.shot.fig .si{padding:6px;border-radius:20px}.shot.fig.win .si{padding-top:26px}.shot.fig.win .si::before{left:14px;top:9px}.shot.fig .si img{border-radius:14px}.shot.fig figcaption{text-align:left;justify-content:flex-start}}
