@@ -18,7 +18,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="preload" href="/assets/jost.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/site.css?v=1.6.0"><script src="/assets/config.js?v=1.6.0" defer></script><script src="/assets/site.js?v=1.6.0" defer></script></head>
+    <link rel="stylesheet" href="/assets/site.css?v=1.5.4"><script src="/assets/config.js?v=1.5.4" defer></script><script src="/assets/site.js?v=1.5.4" defer></script></head>
   <body class="p-apply"><a class="skip" href="#main">Skip to content</a><header class="top">
       <div class="hb"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><nav class="nav" aria-label="Main">
           <ul>
@@ -39,8 +39,6 @@
                   <li><a href="/cloud-services/devsecops-pipeline/"><b>DevSecOps Pipeline</b><span>Security inside every release</span></a></li>
                   <li><a href="/cloud-services/machine-learning/"><b>Machine Learning</b><span>Models for prediction and optimization</span></a></li>
                   <li><a href="/cloud-services/infrastructure-automation/"><b>Infrastructure Automation</b><span>Terraform, CloudFormation and Ansible</span></a></li>
-                  <li><a href="/cloud-services/data-engineering/"><b>Data Engineering</b><span>Governed pipelines and trusted analytics</span></a></li>
-                  <li><a href="/cloud-services/finops/"><b>FinOps &amp; Optimization</b><span>Cost visibility, allocation and optimization</span></a></li>
                 </ul>
               </div>
             </li>
@@ -96,8 +94,6 @@
             <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
             <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
             <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
-            <li><a href="/cloud-services/data-engineering/">Data Engineering</a></li>
-            <li><a href="/cloud-services/finops/">FinOps &amp; Optimization</a></li>
           </ul>
         </details>
         <details>
@@ -131,152 +127,103 @@
     <main id="main">
       <div class="ph1">
 
-
         <div class="w">
-
 
           <nav class="crumb" aria-label="Breadcrumb"><a href="/jobs/">Jobs</a><span aria-hidden="true">/</span><span>Apply</span></nav>
 
-
           <h1>Apply to join the team</h1>
 
-
           <p class="lead">Tell us why you belong here. A real introduction beats a template.</p>
-
 
         </div>
       </div>
       <section class="s">
 
-
         <div class="w two">
-
 
           <div id="box">
 
-
             <form class="f" id="af">
-
 
               <div class="full"><label for="jobId">Position <i>*</i></label><select id="jobId" name="jobId" required><option value="">Choose a position</option><option value="CF-ASD">Application Software Developer</option><option value="CF-SQE">Software Quality Engineer</option><option value="CF-INT">Technology Intern</option><option value="GENERAL">General application</option></select><div class="err" id="jobId-e">
 
-
                 </div>
 
-
               </div>
-
 
               <div><label for="firstName">First name <i>*</i></label><input id="firstName" name="firstName" type="text" required autocomplete=given-name maxlength="80"><div class="err" id="firstName-e">
 
-
                 </div>
 
-
               </div>
-
 
               <div><label for="lastName">Last name <i>*</i></label><input id="lastName" name="lastName" type="text" required autocomplete=family-name maxlength="80"><div class="err" id="lastName-e">
 
-
                 </div>
 
-
               </div>
-
 
               <div><label for="email">Email <i>*</i></label><input id="email" name="email" type="email" required autocomplete=email maxlength="160"><div class="err" id="email-e">
 
-
                 </div>
 
-
               </div>
-
 
               <div><label for="phone">Phone <i>*</i></label><input id="phone" name="phone" type="tel" required autocomplete=tel maxlength="40"><div class="err" id="phone-e">
 
-
                 </div>
 
-
               </div>
-
 
               <div><label for="location">City and state</label><input id="location" name="location" type="text" maxlength="120"><div class="err" id="location-e">
 
-
                 </div>
 
-
               </div>
-
 
               <div><label for="linkedin">LinkedIn or portfolio</label><input id="linkedin" name="linkedin" type="url" maxlength="300" placeholder="https://"><div class="err" id="linkedin-e">
 
-
                 </div>
 
-
               </div>
-
 
               <div class=full><label for="resume">Resume <i>*</i></label><input id="resume" name="resume" type="file" required accept=".pdf,.doc,.docx,.rtf,.txt"><span class=hint>PDF, Word, RTF or text, up to 8 MB.</span><div class="err" id="resume-e">
 
-
                 </div>
 
-
               </div>
-
 
               <div class=full><label for="message">Cover letter</label><textarea id="message" name="message" maxlength="4000"></textarea><span class=hint>Please leave out Social Security numbers, dates of birth and document numbers.</span><div class="err" id="message-e">
 
-
                 </div>
 
-
               </div>
-
 
               <div class="full"><label class="ck"><input id="consent" name="consent" type="checkbox" required><span>Cloud Federations may store my application and contact me about this and similar roles.</span></label><div class="err" id="consent-e">
 
-
                 </div>
 
-
               </div>
-
 
               <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
 
-
               <div class="full"><button class="b" type="submit">Submit application</button></div>
-
 
               <div class="st full" role="status" aria-live="polite">
 
-
               </div>
-
 
             </form>
 
-
           </div>
-
 
           <aside class="aside">
 
-
             <h2>Prefer email?</h2>
-
 
             <p>Send your resume and introduction to <a href="mailto:jobs@cloudfeds.com">jobs@cloudfeds.com</a>.</p>
 
-
           </aside>
-
 
         </div>
       </section>
@@ -301,8 +248,6 @@
             <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
             <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
             <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
-            <li><a href="/cloud-services/data-engineering/">Data Engineering</a></li>
-            <li><a href="/cloud-services/finops/">FinOps &amp; Optimization</a></li>
           </ul>
         </div>
         <div>
@@ -344,7 +289,7 @@
           </ul>
         </div>
       </div>
-      <div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.6.0</span><span><a href="/privacy/">Privacy</a></span></div>
+      <div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.5.4</span><span><a href="/privacy/">Privacy</a></span></div>
     </footer>
 <script>
 addEventListener('DOMContentLoaded',function(){

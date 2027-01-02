@@ -18,7 +18,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="preload" href="/assets/jost.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/site.css?v=1.6.0"><script src="/assets/config.js?v=1.6.0" defer></script><script src="/assets/site.js?v=1.6.0" defer></script></head>
+    <link rel="stylesheet" href="/assets/site.css?v=1.5.4"><script src="/assets/config.js?v=1.5.4" defer></script><script src="/assets/site.js?v=1.5.4" defer></script></head>
   <body class="p-case-studies-nielsen"><a class="skip" href="#main">Skip to content</a><header class="top">
       <div class="hb"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><nav class="nav" aria-label="Main">
           <ul>
@@ -39,8 +39,6 @@
                   <li><a href="/cloud-services/devsecops-pipeline/"><b>DevSecOps Pipeline</b><span>Security inside every release</span></a></li>
                   <li><a href="/cloud-services/machine-learning/"><b>Machine Learning</b><span>Models for prediction and optimization</span></a></li>
                   <li><a href="/cloud-services/infrastructure-automation/"><b>Infrastructure Automation</b><span>Terraform, CloudFormation and Ansible</span></a></li>
-                  <li><a href="/cloud-services/data-engineering/"><b>Data Engineering</b><span>Governed pipelines and trusted analytics</span></a></li>
-                  <li><a href="/cloud-services/finops/"><b>FinOps &amp; Optimization</b><span>Cost visibility, allocation and optimization</span></a></li>
                 </ul>
               </div>
             </li>
@@ -96,8 +94,6 @@
             <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
             <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
             <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
-            <li><a href="/cloud-services/data-engineering/">Data Engineering</a></li>
-            <li><a href="/cloud-services/finops/">FinOps &amp; Optimization</a></li>
           </ul>
         </details>
         <details>
@@ -162,398 +158,269 @@
       </div>
       <section class="s">
 
-
         <div class="w">
-
 
           <div class="sh">
 
-
             <h2>The scale of the challenge</h2>
-
 
             <p>Nielsen’s data workloads included consumer purchase information, television viewership statistics and other market-research data. Scaling traditional servers for that volume was costly and inflexible.</p>
 
-
           </div>
-
 
           <dl class="figs">
 
-
             <div>
-
 
               <dt>Daily data volume</dt>
 
-
               <dd><b>55 TB/day</b><span>Approximate volume processed each day.</span></dd>
-
 
             </div>
 
-
             <div>
-
 
               <dt>Elastic throughput</dt>
 
-
               <dd><b>1–6 TB/hour</b><span>The swing in throughput the system absorbs.</span></dd>
 
-
             </div>
-
 
             <div>
 
-
               <dt>Reported cost</dt>
-
 
               <dd><b>$1,000/day</b><span>System cost of the serverless processing environment.</span></dd>
 
-
             </div>
 
-
           </dl>
-
 
         </div>
       </section>
       <section class="s">
 
-
         <div class="w">
-
 
           <div class="duo n2">
 
-
             <article>
-
 
               <p class="lab">Challenge</p>
 
-
               <h3>Traditional server scaling was expensive and rigid</h3>
-
 
               <p>Handling very large and fluctuating data volumes with pre-provisioned servers created complexity and increased the risk of both over-provisioning and underutilization.</p>
 
-
               <ul>
-
 
                 <li>Massive daily data volume</li>
 
-
                 <li>Spiky processing demand</li>
-
 
                 <li>Server provisioning complexity</li>
 
-
                 <li>Idle-capacity cost</li>
-
 
               </ul>
 
-
             </article>
-
 
             <article>
 
-
               <p class="lab">Solution</p>
-
 
               <h3>Use AWS Lambda as the elastic compute layer</h3>
 
-
               <p>Instead of continuously managing server capacity, Lambda executes defined processing functions and automatically scales the underlying compute with demand.</p>
-
 
               <ul>
 
-
                 <li>Serverless execution</li>
-
 
                 <li>Automatic scaling</li>
 
-
                 <li>Pay for compute used</li>
-
 
                 <li>Reduced server-management burden</li>
 
-
               </ul>
-
 
             </article>
 
-
           </div>
-
 
         </div>
       </section>
       <section class="s deep">
 
-
         <div class="w">
-
 
           <div class="sh">
 
-
             <h2>Why serverless fit the workload</h2>
-
 
             <p>AWS Lambda brought elasticity, cost efficiency and less infrastructure management to high-volume, fluctuating data processing.</p>
 
-
           </div>
-
 
           <div class="plain n3">
 
-
             <article>
-
 
               <p class="lab">Elasticity</p>
 
-
               <h3>Scale with the data</h3>
-
 
               <p>Lambda can add processing capacity during surges and scale back when the data flow slows.</p>
 
-
             </article>
 
-
             <article>
-
 
               <p class="lab">Cost efficiency</p>
 
-
               <h3>Reduce idle capacity</h3>
-
 
               <p>The pay-as-you-go model reduces the need to maintain large pre-provisioned server fleets.</p>
 
-
             </article>
-
 
             <article>
 
-
               <p class="lab">Innovation</p>
-
 
               <h3>Spend less time on servers</h3>
 
-
               <p>Reduced infrastructure management leaves more engineering capacity for data-driven solutions.</p>
-
 
             </article>
 
-
           </div>
-
 
         </div>
       </section>
       <section class="s tint" id="reference-architecture">
 
-
         <div class="w">
-
 
           <div class="sh">
 
-
             <h2>Reference Architecture</h2>
-
 
             <p>An illustrative serverless architecture: high-volume data enters a serverless compute layer where AWS Lambda automatically scales processing capacity.</p>
 
-
           </div>
-
 
           <div class="ref">
 
-
             <article>
-
 
               <p class="lab">Data Sources</p>
 
-
               <h3>High-Volume Market Data</h3>
-
 
               <p>Large streams and batches of Nielsen data create fluctuating processing demand.</p>
 
-
               <ul>
-
 
                 <li>Consumer purchase information</li>
 
-
                 <li>TV viewership statistics</li>
-
 
                 <li>Market-research data</li>
 
-
                 <li>Approximately 55 TB/day</li>
-
 
               </ul>
 
-
             </article>
-
 
             <article class="on">
 
-
               <p class="lab">Serverless Processing</p>
-
 
               <h3>AWS Lambda</h3>
 
-
               <p>Defined processing functions execute without continuously provisioning and maintaining a server fleet.</p>
 
-
               <ul>
-
 
                 <li>Function-based processing</li>
 
-
                 <li>Automatic scaling</li>
-
 
                 <li>Pay-as-you-go compute</li>
 
-
                 <li>Elastic throughput handling</li>
-
 
               </ul>
 
-
             </article>
-
 
             <article>
 
-
               <p class="lab">Processed Output</p>
-
 
               <h3>Analytics-Ready Data</h3>
 
-
               <p>Processed information can flow into downstream analytics and data-driven business workflows.</p>
-
 
               <ul>
 
-
                 <li>Processed datasets</li>
-
 
                 <li>Analytics workflows</li>
 
-
                 <li>Market insights</li>
-
 
                 <li>Data-driven applications</li>
 
-
               </ul>
-
 
             </article>
 
-
           </div>
-
 
           <ul class="refc">
 
-
             <li><b>Automatic scale</b><span>Processing capacity expands and contracts with changing data volume.</span></li>
-
 
             <li><b>Usage-based cost</b><span>Compute is consumed when functions execute rather than maintaining idle servers.</span></li>
 
-
             <li><b>Less server management</b><span>Engineering effort shifts from infrastructure management toward data solutions.</span></li>
 
-
           </ul>
-
 
         </div>
       </section>
       <section class="s tint" id="transformation">
 
-
         <div class="w">
-
 
           <div class="sh">
 
-
             <h2>Explore the Big Data Serverless Transformation</h2>
-
 
             <p>Step through the Nielsen case study from the data-volume challenge to Lambda-based serverless processing, elasticity, cost efficiency and final outcomes.</p>
 
-
           </div>
-
 
           <div class="demo">
 
-
             <div class="demo-h">
-
 
               <div>
 
-
                 <div class="demo-t">Cloud Federations <span>Transformation Story</span></div>
-
 
                 <div class="demo-s">Nielsen · Big Data Processing with AWS Lambda</div>
 
-
               </div>
-
 
               <div class="demo-st" id="storyStatus">CHALLENGE</div>
 
-
             </div>
-
 
             <div class="timeline">
 <button class="tstep active" onclick="showStory(0)" type="button"><b>00</b><span>Challenge</span></button>
@@ -562,205 +429,145 @@
 <button class="tstep" onclick="showStory(3)" type="button"><b>03</b><span>Scale</span></button>
 <button class="tstep" onclick="showStory(4)" type="button"><b>04</b><span>Outcomes</span></button>
 
-
             </div>
-
 
             <div class="runbar">
 <button class="b run" id="storyRunBtn" onclick="runTransformation()" type="button">Run Transformation</button>
 <button class="b ln rst" onclick="resetTransformation()" type="button">Reset</button>
 
-
               <div aria-hidden="true" class="track">
-
 
                 <div class="bar" id="storyProgress">
 
-
                 </div>
-
 
               </div>
 
-
               <div class="runst" id="storyRunState">READY</div>
-
 
             </div>
 
-
             <div class="panes">
-
 
               <div class="pane">
 
-
                 <div class="idx" id="storyPhase">STARTING POINT</div>
-
 
                 <h3 id="storyTitle">Nielsen was processing approximately 55 TB every day</h3>
 
-
                 <p id="storyText"> Traditional server infrastructure was expensive, complex and inflexible for handling such a large and fluctuating data workload. </p>
-
 
                 <ul class="pts" id="storyPoints">
 
-
                   <li>Approximately 55 TB of data arrived each day.</li>
-
 
                   <li>Traditional scaling required pre-provisioned server capacity.</li>
 
-
                   <li>Spiky demand created both over-provisioning and underutilization risks.</li>
-
 
                 </ul>
 
-
                 <h4 class="sub-t">Technology / operating model at this stage</h4>
-
 
                 <div class="chips" id="storyStack">
 <span class="stackchip">Traditional Server Infrastructure</span>
 
-
                 </div>
-
 
               </div>
 
-
               <div class="pane">
-
 
                 <h4 class="sub-t">Before → After Processing Model</h4>
 
-
                 <div class="ba">
-
 
                   <div class="state">
 <small>BEFORE</small>
 <strong>Pre-Provisioned Servers</strong>
 
-
                     <p>Capacity must be planned and maintained in advance of changing data demand.</p>
-
 
                   </div>
 
-
                   <div aria-hidden="true" class="arrow">→</div>
-
 
                   <div class="state">
 <small>AFTER</small>
 <strong id="afterTitle">AWS Lambda Serverless Processing</strong>
 
-
                     <p id="afterText">Compute automatically scales with the data-processing workload.</p>
-
 
                   </div>
 
-
                 </div>
-
 
                 <h4 class="sub-t">Transformation view</h4>
 
-
                 <div class="ctl">
-
 
                   <div>
 <b id="archLeftTitle">INPUT</b>
 <span id="archLeft">55 TB/day of market and measurement data</span>
 
-
                   </div>
-
 
                   <div>
 <b id="archRightTitle">PROCESSING</b>
 <span id="archRight">Traditional server capacity</span>
 
-
                   </div>
-
 
                 </div>
 
-
               </div>
-
 
             </div>
 
-
             <div class="impact">
-
 
               <h4 class="sub-t">Business Outcome Map</h4>
 
-
               <div class="impactg">
-
 
                 <div class="impactitem" id="impact1">
 <small>SCALE</small>
 <strong>1–6 TB/hour</strong>
 <span>The swing in throughput the system absorbs.</span>
 
-
                 </div>
-
 
                 <div class="impactitem" id="impact2">
 <small>COST</small>
 <strong>$1,000/day</strong>
 <span>Reported daily system cost.</span>
 
-
                 </div>
-
 
                 <div class="impactitem" id="impact3">
 <small>INNOVATION</small>
 <strong>Less Server Management</strong>
 <span>More engineering focus on data-driven solutions.</span>
 
-
                 </div>
-
 
               </div>
 
-
             </div>
 
-
           </div>
-
 
         </div>
       </section>
       <section class="cta">
 
-
         <div class="w">
-
 
           <h2>Use serverless compute to scale data processing with demand</h2>
 
-
           <p>Assess where AWS Lambda and serverless architecture can reduce provisioning overhead, improve elasticity and align compute cost more closely with actual processing demand.</p>
 
-
           <p class="btns"><a class="b" href="/connect-with-us/">Start a Serverless Data Assessment</a></p>
-
 
         </div>
       </section>
@@ -785,8 +592,6 @@
             <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
             <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
             <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
-            <li><a href="/cloud-services/data-engineering/">Data Engineering</a></li>
-            <li><a href="/cloud-services/finops/">FinOps &amp; Optimization</a></li>
           </ul>
         </div>
         <div>
@@ -828,7 +633,7 @@
           </ul>
         </div>
       </div>
-      <div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.6.0</span><span><a href="/privacy/">Privacy</a></span></div>
+      <div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.5.4</span><span><a href="/privacy/">Privacy</a></span></div>
     </footer>
 <script>
 const stories = [
