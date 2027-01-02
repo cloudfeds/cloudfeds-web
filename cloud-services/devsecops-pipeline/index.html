@@ -18,7 +18,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="preload" href="/assets/jost.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/site.css?v=1.5.4"><script src="/assets/config.js?v=1.5.4" defer></script><script src="/assets/site.js?v=1.5.4" defer></script></head>
+    <link rel="stylesheet" href="/assets/site.css?v=1.6.0"><script src="/assets/config.js?v=1.6.0" defer></script><script src="/assets/site.js?v=1.6.0" defer></script></head>
   <body class="p-cloud-services-devsecops-pipeline"><a class="skip" href="#main">Skip to content</a><header class="top">
       <div class="hb"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><nav class="nav" aria-label="Main">
           <ul>
@@ -39,6 +39,8 @@
                   <li><a href="/cloud-services/devsecops-pipeline/" aria-current="page"><b>DevSecOps Pipeline</b><span>Security inside every release</span></a></li>
                   <li><a href="/cloud-services/machine-learning/"><b>Machine Learning</b><span>Models for prediction and optimization</span></a></li>
                   <li><a href="/cloud-services/infrastructure-automation/"><b>Infrastructure Automation</b><span>Terraform, CloudFormation and Ansible</span></a></li>
+                  <li><a href="/cloud-services/data-engineering/"><b>Data Engineering</b><span>Governed pipelines and trusted analytics</span></a></li>
+                  <li><a href="/cloud-services/finops/"><b>FinOps &amp; Optimization</b><span>Cost visibility, allocation and optimization</span></a></li>
                 </ul>
               </div>
             </li>
@@ -94,6 +96,8 @@
             <li><a href="/cloud-services/devsecops-pipeline/" aria-current="page">DevSecOps Pipeline</a></li>
             <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
             <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
+            <li><a href="/cloud-services/data-engineering/">Data Engineering</a></li>
+            <li><a href="/cloud-services/finops/">FinOps &amp; Optimization</a></li>
           </ul>
         </details>
         <details>
@@ -159,551 +163,817 @@
       </div>
       <section class="shotw">
 
+
         <div class="w">
+
 
           <figure class="shot">
 
+
             <div class="si"><img src="/assets/img/scene-devsecops.webp" srcset="/assets/img/scene-devsecops-s.webp 1000w, /assets/img/scene-devsecops.webp 1600w" sizes="(max-width:1290px) 95vw, 1240px" width="1600" height="900" alt="Packages on a conveyor pass through four checkpoints and leave with a green shield" style="object-position:75%" loading="lazy"></div>
+
 
             <figcaption>Every change passes the same checks, from first commit to release.</figcaption>
 
+
           </figure>
+
 
         </div>
       </section>
       <section class="s">
 
+
         <div class="w">
+
 
           <div class="sh">
 
+
             <h2>Security becomes part of delivery, not a final checkpoint</h2>
+
 
             <p>Integrate automated security practices into the pipeline so teams can identify vulnerabilities earlier, reduce manual effort and keep software moving.</p>
 
+
           </div>
+
 
           <div class="cards n3">
 
+
             <article>
+
 
               <p class="lab">Pipeline Automation</p>
 
+
               <h3>Automate the delivery path</h3>
+
 
               <p>Design an end-to-end pipeline that combines development workflows and security controls across the SDLC.</p>
 
+
               <ul>
+
 
                 <li>Automated build and test workflows</li>
 
+
                 <li>Repeatable security checks</li>
+
 
                 <li>Delivery-stage controls</li>
 
+
                 <li>Reduced manual handoffs</li>
+
 
                 <li>Consistent release processes</li>
 
+
               </ul>
+
 
             </article>
 
+
             <article>
+
 
               <p class="lab">Shift Security Left</p>
 
+
               <h3>Detect threats earlier</h3>
+
 
               <p>Move security testing closer to development so vulnerabilities can be identified and addressed before release.</p>
 
+
               <ul>
+
 
                 <li>Early threat detection</li>
 
+
                 <li>Security testing</li>
+
 
                 <li>Vulnerability scanning</li>
 
+
                 <li>Pipeline security gates</li>
+
 
                 <li>Faster remediation feedback</li>
 
+
               </ul>
 
+
             </article>
+
 
             <article>
 
+
               <p class="lab">Secure Delivery</p>
+
 
               <h3>Release faster with built-in controls</h3>
 
+
               <p>Automate workflows and security checks to improve delivery velocity while keeping security integrated into the process.</p>
+
 
               <ul>
 
+
                 <li>Continuous delivery</li>
+
 
                 <li>Automated verification</li>
 
+
                 <li>Faster feedback loops</li>
+
 
                 <li>Security embedded in delivery</li>
 
+
                 <li>Development velocity</li>
+
 
               </ul>
 
+
             </article>
 
+
           </div>
+
 
         </div>
       </section>
       <section class="s deep">
 
+
         <div class="w">
+
 
           <div class="sh">
 
+
             <h2>A DevSecOps pipeline connects development, security and operations</h2>
+
 
             <p>Cloud Federations' current service emphasizes pipeline design and implementation, security automation, vulnerability scanning, and stronger collaboration across development, security and operations teams.</p>
 
+
           </div>
+
 
           <figure class="shot up fig win tall">
 
+
             <div class="si"><img class="dg" src="/assets/img/diagram-devsecops-pipeline.webp" srcset="/assets/img/diagram-devsecops-pipeline-s.webp 480w, /assets/img/diagram-devsecops-pipeline.webp 880w" sizes="(max-width:500px) 92vw, 440px" width="880" height="1023" alt="DevSecOps and CI/CD pipeline: code commit, build, unit test, security scan, containerize, deploy to Kubernetes and monitor, with continuous feedback, SAST and SCA, image scanning, runtime security and a plan, code, test, release, operate and monitor loop" loading="lazy" decoding="async"><span class="fb" aria-hidden="true"><svg viewBox="58 10 172 172"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><b>Cloud Federations</b></span></div>
+
 
             <figcaption>Security checks run inside the pipeline, from commit to running workloads, with feedback at every step.</figcaption>
 
+
           </figure>
+
 
           <div class="plain n4">
 
+
             <article>
+
 
               <p class="lab">Code</p>
 
+
               <h3>Development</h3>
+
 
               <p>Move application changes through repeatable source and build workflows.</p>
 
+
             </article>
 
+
             <article>
+
 
               <p class="lab">Secure</p>
 
+
               <h3>Security</h3>
+
 
               <p>Integrate automated testing and vulnerability scanning into delivery.</p>
 
+
             </article>
 
+
             <article>
+
 
               <p class="lab">Operate</p>
 
+
               <h3>Operations</h3>
+
 
               <p>Use consistent release processes to move validated changes toward production.</p>
 
+
             </article>
+
 
             <article>
 
+
               <p class="lab">Collaborate</p>
+
 
               <h3>Shared Ownership</h3>
 
+
               <p>Create faster feedback and communication between development, security and operations.</p>
+
 
             </article>
 
+
           </div>
+
 
         </div>
       </section>
       <section class="s">
 
+
         <div class="w">
+
 
           <div class="sh">
 
+
             <h2>From pipeline discovery to continuous improvement</h2>
+
 
             <p>Use a structured workflow to understand the current delivery process, automate controls, validate security gates and improve release flow.</p>
 
+
           </div>
+
 
           <ol class="path n7">
 
+
             <li><h3>Discover</h3>
+
 
               <p>Map repositories, builds, tests, releases and security checks.</p>
 
+
             </li>
+
 
             <li><h3>Assess</h3>
 
+
               <p>Identify manual steps, security gaps and delivery bottlenecks.</p>
 
+
             </li>
+
 
             <li><h3>Design</h3>
 
+
               <p>Define automated stages, controls and security gates.</p>
 
+
             </li>
+
 
             <li><h3>Automate</h3>
 
+
               <p>Integrate build, test, scanning and delivery workflows.</p>
 
+
             </li>
+
 
             <li><h3>Secure</h3>
 
+
               <p>Move vulnerability detection earlier into the SDLC.</p>
 
+
             </li>
+
 
             <li><h3>Validate</h3>
 
+
               <p>Verify gates, workflow behavior and release readiness.</p>
 
+
             </li>
+
 
             <li><h3>Optimize</h3>
 
+
               <p>Reduce friction and continuously improve delivery.</p>
+
 
             </li>
 
+
           </ol>
+
 
         </div>
       </section>
       <section class="s tint" id="assessment">
 
+
         <div class="w">
+
 
           <div class="sh">
 
+
             <h2>Run a DevSecOps Pipeline Assessment</h2>
+
 
             <p>Choose a delivery profile and run a simulated assessment across discovery, security analysis, pipeline design, automation, validation and optimization.</p>
 
+
           </div>
+
 
           <div class="demo">
 
+
             <div class="demo-h">
 
+
               <div>
+
 
                 <div class="demo-t">Cloud Federations <span>DevSecOps</span> Assessment Console</div>
 
+
                 <div class="demo-s">CI/CD · Security Automation · Vulnerability Scanning · Release Controls</div>
+
 
               </div>
 
+
               <div class="demo-st" id="overall">READY</div>
+
 
             </div>
 
+
             <div class="cfg">
+
 
               <div>
 
+
                 <p class="l">Delivery profile</p>
+
 
                 <div class="modes">
 <button class="mode active" id="m1" onclick="selectMode('Legacy CI/CD')" type="button">Legacy CI/CD</button>
 <button class="mode" id="m2" onclick="selectMode('Cloud-Native')" type="button">Cloud-Native</button>
 <button class="mode" id="m3" onclick="selectMode('Regulated Delivery')" type="button">Regulated Delivery</button>
 
+
                 </div>
+
 
               </div>
 
+
               <div>
+
 
                 <p class="l">Assessment scope</p>
 
+
                 <div class="cfgv">Code → Build → Scan → Release</div>
 
+
               </div>
+
 
               <div>
 
+
                 <p class="l">Operating model</p>
+
 
                 <div class="cfgv">Development + Security + Operations</div>
 
+
               </div>
 
+
             </div>
+
 
             <div class="acts">
 <button class="b run" id="run" onclick="runPOC()" type="button">Run Assessment</button>
 <button class="b ln rst" onclick="resetPOC()" type="button">Reset</button>
 <a class="b ln" href="/connect-with-us/">Start a Real DevSecOps Assessment</a>
 
+
             </div>
+
 
             <div class="stages">
 
+
               <div class="stage" id="s1">
+
 
                 <div class="stage-h"><span class="idx">01</span><span class="sv" id="ss1">Waiting</span></div>
 
+
                 <h3>Discover</h3>
+
 
                 <p>Inventory repositories, pipeline stages, security checks and release workflows.</p>
 
+
                 <div aria-hidden="true" class="track">
+
 
                   <div class="bar" id="b1">
 
+
                   </div>
+
 
                 </div>
 
+
               </div>
+
 
               <div class="stage" id="s2">
 
+
                 <div class="stage-h"><span class="idx">02</span><span class="sv" id="ss2">Waiting</span></div>
+
 
                 <h3>Assess Security</h3>
 
+
                 <p>Identify late-stage checks, vulnerability exposure and manual controls.</p>
 
+
                 <div aria-hidden="true" class="track">
+
 
                   <div class="bar" id="b2">
 
+
                   </div>
+
 
                 </div>
 
+
               </div>
+
 
               <div class="stage" id="s3">
 
+
                 <div class="stage-h"><span class="idx">03</span><span class="sv" id="ss3">Waiting</span></div>
+
 
                 <h3>Design</h3>
 
+
                 <p>Define automated stages, security gates and feedback loops.</p>
 
+
                 <div aria-hidden="true" class="track">
+
 
                   <div class="bar" id="b3">
 
+
                   </div>
+
 
                 </div>
 
+
               </div>
+
 
               <div class="stage" id="s4">
 
+
                 <div class="stage-h"><span class="idx">04</span><span class="sv" id="ss4">Waiting</span></div>
+
 
                 <h3>Automate</h3>
 
+
                 <p>Simulate integrated build, test, scanning and release workflows.</p>
 
+
                 <div aria-hidden="true" class="track">
+
 
                   <div class="bar" id="b4">
 
+
                   </div>
+
 
                 </div>
 
+
               </div>
+
 
               <div class="stage" id="s5">
 
+
                 <div class="stage-h"><span class="idx">05</span><span class="sv" id="ss5">Waiting</span></div>
+
 
                 <h3>Validate</h3>
 
+
                 <p>Test security gates, failure paths and release readiness.</p>
 
+
                 <div aria-hidden="true" class="track">
+
 
                   <div class="bar" id="b5">
 
+
                   </div>
+
 
                 </div>
 
+
               </div>
+
 
               <div class="stage" id="s6">
 
+
                 <div class="stage-h"><span class="idx">06</span><span class="sv" id="ss6">Waiting</span></div>
+
 
                 <h3>Optimize</h3>
 
+
                 <p>Prioritize automation, security and delivery-flow improvements.</p>
+
 
                 <div aria-hidden="true" class="track">
 
+
                   <div class="bar" id="b6">
 
+
                   </div>
+
 
                 </div>
 
+
               </div>
 
+
             </div>
+
 
             <div class="nums">
 
+
               <div>
+
 
                 <div class="v" id="mv1">—</div>
 
+
                 <div class="l">Pipeline Steps Reviewed</div>
+
 
               </div>
 
+
               <div>
+
 
                 <div class="v" id="mv2">—</div>
 
+
                 <div class="l">Security Checks</div>
+
 
               </div>
 
+
               <div>
+
 
                 <div class="v" id="mv3">—</div>
 
+
                 <div class="l">Manual Gates</div>
 
+
               </div>
+
 
               <div>
 
+
                 <div class="v" id="mv4">—</div>
+
 
                 <div class="l">Priority Actions</div>
 
+
               </div>
 
+
             </div>
+
 
             <div class="finds">
 
+
               <h4 class="sub-t">DevSecOps Findings</h4>
+
 
               <div class="finds-g">
 
+
                 <div class="find">
+
 
                   <p class="l">Late security checks</p><strong id="f1">—</strong><span id="fd1">Awaiting security assessment</span></div>
 
+
                 <div class="find">
+
 
                   <p class="l">Automation candidates</p><strong id="f2">—</strong><span id="fd2">Awaiting pipeline design</span></div>
 
+
                 <div class="find">
+
 
                   <p class="l">Vulnerability gates</p><strong id="f3">—</strong><span id="fd3">Awaiting security integration</span></div>
 
+
                 <div class="find">
+
 
                   <p class="l">Release bottlenecks</p><strong id="f4">—</strong><span id="fd4">Awaiting validation</span></div>
 
+
               </div>
 
+
             </div>
+
 
             <div class="rds">
 
+
               <h4 class="sub-t">DevSecOps Readiness</h4>
+
 
               <div class="rd"><span class="rl">Automation readiness</span><div aria-hidden="true" class="track">
 
+
                   <div class="bar" id="r1">
 
+
                   </div>
+
 
                 </div><span class="rv" id="rv1">—</span></div>
 
+
               <div class="rd"><span class="rl">Security readiness</span><div aria-hidden="true" class="track">
+
 
                   <div class="bar" id="r2">
 
+
                   </div>
+
 
                 </div><span class="rv" id="rv2">—</span></div>
 
+
               <div class="rd"><span class="rl">Release readiness</span><div aria-hidden="true" class="track">
+
 
                   <div class="bar" id="r3">
 
+
                   </div>
+
 
                 </div><span class="rv" id="rv3">—</span></div>
 
+
               <div class="rd"><span class="rl">Collaboration readiness</span><div aria-hidden="true" class="track">
+
 
                   <div class="bar" id="r4">
 
+
                   </div>
+
 
                 </div><span class="rv" id="rv4">—</span></div>
 
+
             </div>
+
 
             <div class="summ">
 
+
               <h4 class="sub-t">Assessment Summary</h4>
+
 
               <div class="pending" id="summary">Run the assessment to compile a DevSecOps pipeline summary.</div>
 
+
             </div>
+
 
             <div class="log">
 
+
               <h4 class="sub-t">Assessment Activity</h4>
+
 
               <div aria-label="Activity" aria-live="polite" class="logbox" id="log" role="log" tabindex="0">
 
+
                 <div class="log-line">DevSecOps assessment ready.</div>
+
 
                 <div class="log-line muted">Choose a delivery profile and run the simulation.</div>
 
+
               </div>
+
 
             </div>
 
+
             <div class="note">This demo runs on simulated data in your browser.</div>
 
+
           </div>
+
 
         </div>
       </section>
       <section class="cta">
 
+
         <div class="w">
+
 
           <h2>Automate delivery. Move security earlier. Release with confidence.</h2>
 
+
           <p>Build a DevSecOps pipeline that integrates automated security throughout the SDLC and strengthens collaboration across development, security and operations.</p>
 
+
           <p class="btns"><a class="b" href="/connect-with-us/">Start a DevSecOps Assessment</a></p>
+
 
         </div>
       </section>
@@ -728,6 +998,8 @@
             <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
             <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
             <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
+            <li><a href="/cloud-services/data-engineering/">Data Engineering</a></li>
+            <li><a href="/cloud-services/finops/">FinOps &amp; Optimization</a></li>
           </ul>
         </div>
         <div>
@@ -769,7 +1041,7 @@
           </ul>
         </div>
       </div>
-      <div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.5.4</span><span><a href="/privacy/">Privacy</a></span></div>
+      <div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.6.0</span><span><a href="/privacy/">Privacy</a></span></div>
     </footer>
 <script>
 let selected="Legacy CI/CD",running=false;

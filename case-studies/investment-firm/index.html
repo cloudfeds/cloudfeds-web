@@ -18,7 +18,7 @@
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="preload" href="/assets/jost.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/figtree.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/site.css?v=1.5.4"><script src="/assets/config.js?v=1.5.4" defer></script><script src="/assets/site.js?v=1.5.4" defer></script></head>
+    <link rel="stylesheet" href="/assets/site.css?v=1.6.0"><script src="/assets/config.js?v=1.6.0" defer></script><script src="/assets/site.js?v=1.6.0" defer></script></head>
   <body class="p-case-studies-investment-firm"><a class="skip" href="#main">Skip to content</a><header class="top">
       <div class="hb"><a class="logo" href="/" aria-label="Cloud Federations home"><svg class="mark" viewBox="58 10 172 172" aria-hidden="true"><circle cx="117.500" cy="61" r="47" fill="#ff00cf"/><circle cx="193.500" cy="143.500" r="34" fill="#7600b6"/><circle cx="89" cy="143.500" r="28.500" fill="#a4d9ff"/><circle cx="199.500" cy="74.500" r="13" fill="#56e245"/></svg><span>Cloud<br>Federations</span></a><nav class="nav" aria-label="Main">
           <ul>
@@ -39,6 +39,8 @@
                   <li><a href="/cloud-services/devsecops-pipeline/"><b>DevSecOps Pipeline</b><span>Security inside every release</span></a></li>
                   <li><a href="/cloud-services/machine-learning/"><b>Machine Learning</b><span>Models for prediction and optimization</span></a></li>
                   <li><a href="/cloud-services/infrastructure-automation/"><b>Infrastructure Automation</b><span>Terraform, CloudFormation and Ansible</span></a></li>
+                  <li><a href="/cloud-services/data-engineering/"><b>Data Engineering</b><span>Governed pipelines and trusted analytics</span></a></li>
+                  <li><a href="/cloud-services/finops/"><b>FinOps &amp; Optimization</b><span>Cost visibility, allocation and optimization</span></a></li>
                 </ul>
               </div>
             </li>
@@ -94,6 +96,8 @@
             <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
             <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
             <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
+            <li><a href="/cloud-services/data-engineering/">Data Engineering</a></li>
+            <li><a href="/cloud-services/finops/">FinOps &amp; Optimization</a></li>
           </ul>
         </details>
         <details>
@@ -159,305 +163,452 @@
       </div>
       <section class="s">
 
+
         <div class="w">
+
 
           <div class="sh">
 
+
             <h2>The application was modernized. The infrastructure was not.</h2>
+
 
             <p>The firm had successfully optimized application architecture with Docker containers, but local infrastructure provisioning still made it resource-intensive to spin up new microservices.</p>
 
+
           </div>
+
 
           <div class="duo n2">
 
+
             <article>
+
 
               <p class="lab">Challenge</p>
 
+
               <h3>On-prem infrastructure constrained developer agility</h3>
+
 
               <p>Developers could not take full advantage of their containerized application architecture because environment creation and server setup remained slow and resource-intensive.</p>
 
+
               <ul>
+
 
                 <li>Dockerized application architecture</li>
 
+
                 <li>Manual or slow local infrastructure provisioning</li>
+
 
                 <li>Longer development cycles</li>
 
+
                 <li>Strict security and compliance expectations</li>
+
 
               </ul>
 
+
             </article>
+
 
             <article>
 
+
               <p class="lab">Solution</p>
+
 
               <h3>Secure, automated AWS infrastructure</h3>
 
+
               <p>Cloud Federations designed and implemented a cloud operating model built around automated provisioning, isolation, repeatability and centralized control.</p>
+
 
               <ul>
 
+
                 <li>Automated AWS infrastructure</li>
+
 
                 <li>Separate VPC per environment</li>
 
+
                 <li>Canonical CloudFormation templates</li>
+
 
                 <li>Centralized Utility VPC</li>
 
+
                 <li>PCI-DSS security controls</li>
+
 
               </ul>
 
+
             </article>
 
+
           </div>
+
 
         </div>
       </section>
       <section class="s deep">
 
+
         <div class="w">
+
 
           <div class="sh">
 
+
             <h2>Five design decisions shaped the transformation</h2>
+
 
             <p>The design focused on DevOps acceleration, security, network isolation, standardized infrastructure and centralized shared services.</p>
 
+
           </div>
+
 
           <div class="plain n5">
 
+
             <article>
+
 
               <p class="lab">Automate</p>
 
+
               <h3>Accelerate DevOps</h3>
+
 
               <p>Automated provisioning removed manual server setup and helped developers spin up new microservices faster.</p>
 
+
             </article>
 
+
             <article>
+
 
               <p class="lab">Secure</p>
 
+
               <h3>Apply PCI-DSS controls</h3>
+
 
               <p>Security controls were implemented as a governance best practice even though the application did not store cardholder data.</p>
 
+
             </article>
 
+
             <article>
+
 
               <p class="lab">Isolate</p>
 
+
               <h3>Separate VPCs by environment</h3>
+
 
               <p>Each AWS environment resided in its own VPC to improve isolation and security.</p>
 
+
             </article>
 
+
             <article>
+
 
               <p class="lab">Standardize</p>
 
+
               <h3>Canonical CloudFormation</h3>
+
 
               <p>Repeatable templates standardized infrastructure provisioning and simplified future deployments.</p>
 
+
             </article>
+
 
             <article>
 
+
               <p class="lab">Centralize</p>
+
 
               <h3>Utility VPC</h3>
 
+
               <p>Shared services such as security tools, access controls and configuration management were centralized.</p>
+
 
             </article>
 
+
           </div>
+
 
         </div>
       </section>
       <section class="s">
 
+
         <div class="w">
+
 
           <div class="sh">
 
+
             <h2>Reported outcomes</h2>
+
 
             <p>The results: faster delivery, a stronger security posture and easier compliance.</p>
 
+
           </div>
+
 
           <div class="plain n3">
 
+
             <article>
+
 
               <p class="lab">Development</p>
 
+
               <h3>Faster development cycles</h3>
+
 
               <p>Streamlined infrastructure provisioning supported rapid deployment of new microservices and accelerated DevOps.</p>
 
+
             </article>
 
+
             <article>
+
 
               <p class="lab">Security</p>
 
+
               <h3>Enhanced security</h3>
+
 
               <p>Security best practices and PCI-DSS controls strengthened the overall security posture of the platform.</p>
 
+
             </article>
+
 
             <article>
 
+
               <p class="lab">Compliance</p>
+
 
               <h3>Improved compliance</h3>
 
+
               <p>The AWS environment was designed to satisfy strict compliance requirements and strengthen governance.</p>
+
 
             </article>
 
+
           </div>
+
 
         </div>
       </section>
       <section class="s tint" id="reference-architecture">
 
+
         <div class="w">
+
 
           <div class="sh">
 
+
             <h2>Reference Architecture</h2>
+
 
             <p>A simplified representation of the architecture described in the case study: Dockerized microservices run in isolated AWS environments, provisioned through canonical CloudFormation templates and supported by a centralized Utility VPC.</p>
 
+
           </div>
+
 
           <div class="ref">
 
+
             <article>
+
 
               <p class="lab">Application Layer</p>
 
+
               <h3>Dockerized Microservices</h3>
+
 
               <p>The firm had already modernized application architecture using Docker containers.</p>
 
+
               <ul>
+
 
                 <li>Containerized services</li>
 
+
                 <li>Microservice-oriented delivery</li>
+
 
                 <li>Rapid application iteration</li>
 
+
               </ul>
 
+
             </article>
+
 
             <article class="on">
 
+
               <p class="lab">AWS Environments</p>
+
 
               <h3>Separate VPC per Environment</h3>
 
+
               <p>Each AWS environment is isolated in its own VPC and provisioned through standardized infrastructure code.</p>
 
+
               <ul>
+
 
                 <li>Environment isolation</li>
 
+
                 <li>Amazon VPC</li>
+
 
                 <li>Canonical CloudFormation templates</li>
 
+
                 <li>Automated provisioning</li>
+
 
               </ul>
 
+
             </article>
+
 
             <article>
 
+
               <p class="lab">Shared Services</p>
+
 
               <h3>Utility VPC</h3>
 
+
               <p>A dedicated Utility VPC centralizes shared operational and security services.</p>
+
 
               <ul>
 
+
                 <li>Security tools</li>
+
 
                 <li>Access controls</li>
 
+
                 <li>Configuration management</li>
+
 
                 <li>Centralized administration</li>
 
+
               </ul>
+
 
             </article>
 
+
           </div>
+
 
           <ul class="refc">
 
+
             <li><b>Infrastructure as code</b><span>Canonical CloudFormation templates drive consistent deployments.</span></li>
+
 
             <li><b>Network isolation</b><span>Separate VPCs improve environment segmentation and control.</span></li>
 
+
             <li><b>Security governance</b><span>PCI-DSS controls strengthen the platform beyond minimum application requirements.</span></li>
+
 
             <li><b>Centralized services</b><span>Utility VPC consolidates common security and configuration functions.</span></li>
 
+
           </ul>
+
 
         </div>
       </section>
       <section class="s tint" id="transformation">
 
+
         <div class="w">
+
 
           <div class="sh">
 
+
             <h2>Explore the Secure DevOps Transformation</h2>
+
 
             <p>Step through the case study from on-prem infrastructure friction to automated AWS provisioning, network isolation, centralized services, security controls and final business outcomes.</p>
 
+
           </div>
+
 
           <div class="demo">
 
+
             <div class="demo-h">
+
 
               <div>
 
+
                 <div class="demo-t">Cloud Federations <span>Transformation Story</span></div>
+
 
                 <div class="demo-s">Investment Firm · AWS DevOps &amp; Secure Infrastructure</div>
 
+
               </div>
+
 
               <div class="demo-st" id="storyStatus">CHALLENGE</div>
 
+
             </div>
+
 
             <div class="timeline">
 <button class="tstep active" onclick="showStory(0)" type="button"><b>00</b><span>Challenge</span></button>
@@ -467,146 +618,206 @@
 <button class="tstep" onclick="showStory(4)" type="button"><b>04</b><span>Secure</span></button>
 <button class="tstep" onclick="showStory(5)" type="button"><b>05</b><span>Outcomes</span></button>
 
+
             </div>
+
 
             <div class="runbar">
 <button class="b run" id="storyRunBtn" onclick="runTransformation()" type="button">Run Transformation</button>
 <button class="b ln rst" onclick="resetTransformation()" type="button">Reset</button>
 
+
               <div aria-hidden="true" class="track">
+
 
                 <div class="bar" id="storyProgress">
 
+
                 </div>
+
 
               </div>
 
+
               <div class="runst" id="storyRunState">READY</div>
+
 
             </div>
 
+
             <div class="panes">
+
 
               <div class="pane">
 
+
                 <div class="idx" id="storyPhase">STARTING POINT</div>
+
 
                 <h3 id="storyTitle">Modern application architecture was constrained by legacy infrastructure</h3>
 
+
                 <p id="storyText"> The firm had optimized applications with Docker containers, but developers still depended on resource-intensive local infrastructure provisioning to create new microservices. </p>
+
 
                 <ul class="pts" id="storyPoints">
 
+
                   <li>Docker containers improved application architecture.</li>
+
 
                   <li>On-prem infrastructure still slowed environment creation.</li>
 
+
                   <li>Security and compliance could not be weakened during the transition.</li>
+
 
                 </ul>
 
+
                 <h4 class="sub-t">Technology / operating model at this stage</h4>
+
 
                 <div class="chips" id="storyStack">
 <span class="stackchip">Docker</span>
 <span class="stackchip">On-Premises Infrastructure</span>
 
+
                 </div>
+
 
               </div>
 
+
               <div class="pane">
+
 
                 <h4 class="sub-t">Before → After Operating Model</h4>
 
+
                 <div class="ba">
+
 
                   <div class="state">
 <small>BEFORE</small>
 <strong>On-Prem Provisioning</strong>
 
+
                     <p>Infrastructure setup is resource-intensive and slows creation of new microservices.</p>
+
 
                   </div>
 
+
                   <div aria-hidden="true" class="arrow">→</div>
+
 
                   <div class="state">
 <small>AFTER</small>
 <strong id="afterTitle">Automated AWS Infrastructure</strong>
 
+
                     <p id="afterText">Cloud infrastructure is provisioned consistently and securely using automation.</p>
+
 
                   </div>
 
+
                 </div>
+
 
                 <h4 class="sub-t">Transformation view</h4>
 
+
                 <div class="ctl">
+
 
                   <div>
 <b id="archLeftTitle">APPLICATION</b>
 <span id="archLeft">Dockerized microservices</span>
 
+
                   </div>
+
 
                   <div>
 <b id="archRightTitle">INFRASTRUCTURE</b>
 <span id="archRight">On-prem provisioning</span>
 
+
                   </div>
+
 
                 </div>
 
+
               </div>
+
 
             </div>
 
+
             <div class="impact">
+
 
               <h4 class="sub-t">Business Outcome Map</h4>
 
+
               <div class="impactg">
+
 
                 <div class="impactitem" id="impact1">
 <small>DEVELOPMENT</small>
 <strong>Faster DevOps</strong>
 <span>Rapid provisioning supports quicker microservice deployment.</span>
 
+
                 </div>
+
 
                 <div class="impactitem" id="impact2">
 <small>SECURITY</small>
 <strong>Security ↑</strong>
 <span>Network isolation and PCI-DSS controls strengthen the platform.</span>
 
+
                 </div>
+
 
                 <div class="impactitem" id="impact3">
 <small>COMPLIANCE</small>
 <strong>Compliance ↑</strong>
 <span>Standardized, governed infrastructure supports strict requirements.</span>
 
+
                 </div>
+
 
               </div>
 
+
             </div>
 
+
           </div>
+
 
         </div>
       </section>
       <section class="cta">
 
+
         <div class="w">
+
 
           <h2>Automate infrastructure without compromising security or compliance</h2>
 
+
           <p>Build an AWS operating model around repeatable provisioning, environment isolation, centralized shared services and security controls that accelerate development.</p>
 
+
           <p class="btns"><a class="b" href="/connect-with-us/">Start a Secure Cloud Assessment</a></p>
+
 
         </div>
       </section>
@@ -631,6 +842,8 @@
             <li><a href="/cloud-services/devsecops-pipeline/">DevSecOps Pipeline</a></li>
             <li><a href="/cloud-services/machine-learning/">Machine Learning</a></li>
             <li><a href="/cloud-services/infrastructure-automation/">Infrastructure Automation</a></li>
+            <li><a href="/cloud-services/data-engineering/">Data Engineering</a></li>
+            <li><a href="/cloud-services/finops/">FinOps &amp; Optimization</a></li>
           </ul>
         </div>
         <div>
@@ -672,7 +885,7 @@
           </ul>
         </div>
       </div>
-      <div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.5.4</span><span><a href="/privacy/">Privacy</a></span></div>
+      <div class="w base"><span>© 2027 Cloud Federations, Inc. · Version 1.6.0</span><span><a href="/privacy/">Privacy</a></span></div>
     </footer>
 <script>
 const stories = [
